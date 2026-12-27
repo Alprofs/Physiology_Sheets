@@ -488,6 +488,17 @@ allLectures.push({
       "en": "1) *greater* the velocity (p.7). <br>2) *−90 mV* in large nerve fibers (p.12); her questions use −70 mV for a neuron. <br>3) *saltatory conduction* (p.21). <br>4) *absolute refractory period* (p.23). <br>5) *all-or-none* law (p.19). <br>6) the *A* group fibers are the largest and fastest; the lecture lists pressure among the factors that block conduction (continuous pressure), and the C fibers are the smallest (p.7, p.24). <br>7) *high extracellular Ca²⁺, low extracellular K⁺, local anesthetics, neuromuscular blockers and continuous cold or pressure* (p.24).",
       "ar": "1) *زادت* السرعة (ص.7). <br>2) *-90 مللي فولت* في الألياف الكبيرة (ص.12)، وأسئلة الدكتورة تستخدم -70 للعصبون. <br>3) *التوصيل القافز* (ص.21). <br>4) *الفترة الحرارية المطلقة* (ص.23). <br>5) قاعدة *الكل أو لا شيء* (ص.19). <br>6) ألياف المجموعة *A* أكبر وأسرع، والمحاضرة تذكر الضغط المستمر ضمن العوامل التي تمنع التوصيل (ص.7، ص.24). <br>7) *ارتفاع الكالسيوم خارج الخلية ونقص البوتاسيوم والمخدرات الموضعية ومرخيات العضلات والبرد أو الضغط المستمر* (ص.24)."
      }
+    },
+    {
+     "type": "reveal",
+     "nodeTitle": {
+      "en": "Part B, item 6 — The type of nerve fiber most sensitive to pressure is:",
+      "ar": "الجزء ب، بند 6 — أكثر أنواع الألياف العصبية حساسية للضغط:"
+     },
+     "content": {
+      "en": "The lecture does not name a fiber type for pressure. It says only that <b>continuous pressure</b> blocks the circulation, so there is no energy for the Na⁺-K⁺ pump and no action potential (p.24), and it classifies fibers by diameter and velocity (A largest and myelinated, B myelinated, C smallest and unmyelinated, p.7). <i>Left here instead of inventing a fiber name.</i>",
+      "ar": "المحاضرة لا تسمي نوع ليف للضغط. تقول فقط إن <b>الضغط المستمر</b> يمنع الدورة فلا توجد طاقة لمضخة الصوديوم-بوتاسيوم ولا يحدث جهد فعل (ص.24)، وتصنف الألياف بالقطر والسرعة (A أكبر ومغمدة، B مغمدة، C أصغر وغير مغمدة، ص.7). <i>تُركت هنا بدل اختلاق اسم ليف.</i>"
+     }
     }
    ]
   }

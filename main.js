@@ -23,7 +23,7 @@ let gatedQuizActive = false;
 const uiStrings = {
     ar: {
         pill: "مراجعة الفيسيولوجي",
-        subtitle: "مصطلحات وشرح وأسئلة، محاضرة بمحاضرة",
+        subtitle: "أسئلة شيت الدكتورة، محاضرة بمحاضرة",
         revBtn: "الشرح",
         solveBtn: "الأسئلة",
         revTitle: "الشرح",
@@ -82,7 +82,7 @@ const uiStrings = {
     },
     en: {
         pill: "Physiology Practice",
-        subtitle: "Terms, explanation and questions, lecture by lecture",
+        subtitle: "The doctor's sheet questions, lecture by lecture",
         revBtn: "Explanation",
         solveBtn: "Questions",
         revTitle: "Explanation",

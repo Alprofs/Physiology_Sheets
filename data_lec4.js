@@ -419,8 +419,8 @@ allLectures.push({
       "ar": "اذكر مراحل جهد الفعل."
      },
      "content": {
-      "en": "1) Depolarization: −90 to +35 mV, caused by Na⁺ entry (p.16). 2) Repolarization: +35 back to −90 mV, caused by closure of Na⁺ channels and opening of K⁺ channels (p.17). 3) Re-establishment of the resting membrane potential by the Na⁺-K⁺ pump (p.18).",
-      "ar": "1) إزالة الاستقطاب: من -90 إلى +35 بدخول الصوديوم (ص.16). 2) عودة الاستقطاب: من +35 إلى -90 بغلق الصوديوم وفتح البوتاسيوم (ص.17). 3) إعادة تكوين جهد الراحة بمضخة الصوديوم-بوتاسيوم (ص.18)."
+      "en": "<ol><li>Depolarization: −90 to +35 mV, caused by Na⁺ entry (p.16). 2) Repolarization: +35 back to −90 mV, caused by closure of Na⁺ channels and opening of K⁺ channels (p.17). 3) Re-establishment of the resting membrane potential by the Na⁺-K⁺ pump (p.18).</li></ol>",
+      "ar": "<ol><li>إزالة الاستقطاب: من -90 إلى +35 بدخول الصوديوم (ص.16). 2) عودة الاستقطاب: من +35 إلى -90 بغلق الصوديوم وفتح البوتاسيوم (ص.17). 3) إعادة تكوين جهد الراحة بمضخة الصوديوم-بوتاسيوم (ص.18).</li></ol>"
      }
     },
     {
@@ -474,8 +474,8 @@ allLectures.push({
       "ar": "اذكر الفروق بين الخلايا العصبية وباقي خلايا الجسم."
      },
      "content": {
-      "en": "1) They have processes (dendrites and axon). 2) They have Nissl granules and neurofibrillae. 3) No centrosome, so they lose the power of division. 4) They secrete neurotransmitter (p.5).",
-      "ar": "1) لها امتدادات (تغصنات ومحور). 2) بها حبيبات نيسل ولييفات عصبية. 3) بلا جسم مركزي فتفقد القدرة على الانقسام. 4) تفرز الناقل العصبي (ص.5)."
+      "en": "<ol><li>They have processes (dendrites and axon). 2) They have Nissl granules and neurofibrillae. 3) No centrosome, so they lose the power of division. 4) They secrete neurotransmitter (p.5).</li></ol>",
+      "ar": "<ol><li>لها امتدادات (تغصنات ومحور). 2) بها حبيبات نيسل ولييفات عصبية. 3) بلا جسم مركزي فتفقد القدرة على الانقسام. 4) تفرز الناقل العصبي (ص.5).</li></ol>"
      }
     },
     {
@@ -485,8 +485,8 @@ allLectures.push({
       "ar": "الجزء ب — أكمل: كلما زاد قطر الليف ____ سرعة التوصيل؛ القيمة الطبيعية لجهد الراحة في الألياف العصبية ____؛ التوصيل في الألياف المغمدة يحدث بـ____؛ الفترة التي لا ينتج فيها أي مؤثر جهد فعل هي ____؛ جهد الفعل يتبع قاعدة ____؛ أكثر الألياف حساسية للضغط ____؛ استثارة الليف تقل بـ____."
      },
      "content": {
-      "en": "1) *greater* the velocity (p.7). <br>2) *−90 mV* in large nerve fibers (p.12); her questions use −70 mV for a neuron. <br>3) *saltatory conduction* (p.21). <br>4) *absolute refractory period* (p.23). <br>5) *all-or-none* law (p.19). <br>6) the *A* group fibers are the largest and fastest; the lecture lists pressure among the factors that block conduction (continuous pressure), and the C fibers are the smallest (p.7, p.24). <br>7) *high extracellular Ca²⁺, low extracellular K⁺, local anesthetics, neuromuscular blockers and continuous cold or pressure* (p.24).",
-      "ar": "1) *زادت* السرعة (ص.7). <br>2) *-90 مللي فولت* في الألياف الكبيرة (ص.12)، وأسئلة الدكتورة تستخدم -70 للعصبون. <br>3) *التوصيل القافز* (ص.21). <br>4) *الفترة الحرارية المطلقة* (ص.23). <br>5) قاعدة *الكل أو لا شيء* (ص.19). <br>6) ألياف المجموعة *A* أكبر وأسرع، والمحاضرة تذكر الضغط المستمر ضمن العوامل التي تمنع التوصيل (ص.7، ص.24). <br>7) *ارتفاع الكالسيوم خارج الخلية ونقص البوتاسيوم والمخدرات الموضعية ومرخيات العضلات والبرد أو الضغط المستمر* (ص.24)."
+      "en": "<ol><li>*greater* the velocity (p.7). </li><li>*−90 mV* in large nerve fibers (p.12); her questions use −70 mV for a neuron. </li><li>*saltatory conduction* (p.21). </li><li>*absolute refractory period* (p.23). </li><li>*all-or-none* law (p.19). </li><li>the *A* group fibers are the largest and fastest; the lecture lists pressure among the factors that block conduction (continuous pressure), and the C fibers are the smallest (p.7, p.24). </li><li>*high extracellular Ca²⁺, low extracellular K⁺, local anesthetics, neuromuscular blockers and continuous cold or pressure* (p.24).</li></ol>",
+      "ar": "<ol><li>*زادت* السرعة (ص.7). </li><li>*-90 مللي فولت* في الألياف الكبيرة (ص.12)، وأسئلة الدكتورة تستخدم -70 للعصبون. </li><li>*التوصيل القافز* (ص.21). </li><li>*الفترة الحرارية المطلقة* (ص.23). </li><li>قاعدة *الكل أو لا شيء* (ص.19). </li><li>ألياف المجموعة *A* أكبر وأسرع، والمحاضرة تذكر الضغط المستمر ضمن العوامل التي تمنع التوصيل (ص.7، ص.24). </li><li>*ارتفاع الكالسيوم خارج الخلية ونقص البوتاسيوم والمخدرات الموضعية ومرخيات العضلات والبرد أو الضغط المستمر* (ص.24).</li></ol>"
      }
     },
     {

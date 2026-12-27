@@ -1294,8 +1294,8 @@ allLectures.push({
   },
   {
    "q": {
-    "en": "Matching - Glomerular filtration rate",
-    "ar": "مطابقة - معدل الترشيح الكبيبي"
+    "en": "Which of the following correctly describes glomerular filtration rate?",
+    "ar": "أي مما يلي يصف معدل الترشيح الكبيبي وصفاً صحيحاً؟"
    },
    "opts": {
     "en": [
@@ -1313,14 +1313,14 @@ allLectures.push({
    },
    "correct": 1,
    "hint": {
-    "en": "*Why:* the GFR is a rate - the volume of filtrate the two kidneys produce per minute, normally 125 ml/min. Her printed matching key: 1-b. <br><b>p.25</b>",
-    "ar": "*السبب:* معدل الترشيح كمية زمنية - حجم الرشيح الذي تنتجه الكليتان في الدقيقة، طبيعياً 125 مل/دقيقة. مفتاح المطابقة المطبوع: 1-b. <br><b>ص.25</b>"
+    "en": "*Why:* the GFR is a rate - the volume of filtrate the two kidneys produce per minute, normally 125 ml/min. Her printed key: 1-b. <br><b>p.25</b>",
+    "ar": "*السبب:* معدل الترشيح كمية زمنية - حجم الرشيح الذي تنتجه الكليتان في الدقيقة، طبيعياً 125 مل/دقيقة. المفتاح المطبوع: 1-b. <br><b>ص.25</b>"
    }
   },
   {
    "q": {
-    "en": "Matching - Capillary hydrostatic pressure in the glomerulus",
-    "ar": "مطابقة - الضغط الهيدروستاتيكي لشعيرات الكبيبة"
+    "en": "Which of the following correctly describes capillary hydrostatic pressure in the glomerulus?",
+    "ar": "أي مما يلي يصف الضغط الهيدروستاتيكي لشعيرات الكبيبة وصفاً صحيحاً؟"
    },
    "opts": {
     "en": [
@@ -1338,14 +1338,14 @@ allLectures.push({
    },
    "correct": 0,
    "hint": {
-    "en": "*Why:* it is the force that drives filtration (about 60 mmHg). Her printed matching key: 2-a. <br><b>p.26</b>",
-    "ar": "*السبب:* هو القوة الدافعة للترشيح (نحو 60 مم زئبق). مفتاح المطابقة المطبوع: 2-a. <br><b>ص.26</b>"
+    "en": "*Why:* it is the force that drives filtration (about 60 mmHg). Her printed key: 2-a. <br><b>p.26</b>",
+    "ar": "*السبب:* هو القوة الدافعة للترشيح (نحو 60 مم زئبق). المفتاح المطبوع: 2-a. <br><b>ص.26</b>"
    }
   },
   {
    "q": {
-    "en": "Matching - Colloid osmotic pressure in Bowman's space",
-    "ar": "مطابقة - الضغط الأسموزي الغرواني في حيز بومان"
+    "en": "Which of the following correctly describes colloid osmotic pressure in Bowman's space?",
+    "ar": "أي مما يلي يصف الضغط الأسموزي الغرواني في حيز بومان وصفاً صحيحاً؟"
    },
    "opts": {
     "en": [
@@ -1363,14 +1363,14 @@ allLectures.push({
    },
    "correct": 2,
    "hint": {
-    "en": "*Why:* it is one of the forces opposing filtration. Her printed matching key: 3-c. <br><b>p.26</b>",
-    "ar": "*السبب:* هو من القوى المعارضة للترشيح. مفتاح المطابقة المطبوع: 3-c. <br><b>ص.26</b>"
+    "en": "*Why:* it is one of the forces opposing filtration. Her printed key: 3-c. <br><b>p.26</b>",
+    "ar": "*السبب:* هو من القوى المعارضة للترشيح. المفتاح المطبوع: 3-c. <br><b>ص.26</b>"
    }
   },
   {
    "q": {
-    "en": "Matching - Efferent arteriolar constriction effect on GFR",
-    "ar": "مطابقة - أثر تضيق الشريان الصادر على معدل الترشيح"
+    "en": "Which of the following correctly describes efferent arteriolar constriction effect on GFR?",
+    "ar": "أي مما يلي يصف أثر تضيق الشريان الصادر على معدل الترشيح وصفاً صحيحاً؟"
    },
    "opts": {
     "en": [
@@ -1388,14 +1388,14 @@ allLectures.push({
    },
    "correct": 3,
    "hint": {
-    "en": "*Why:* narrowing the efferent arteriole raises the resistance after the glomerulus and pushes the glomerular pressure up, so GFR rises. Her printed matching key: 4-d. <br><b>p.28</b>",
-    "ar": "*السبب:* تضييق الصادر يرفع المقاومة بعد الكبيبة فيرفع الضغط الكبيبي ويزيد الترشيح. مفتاح المطابقة المطبوع: 4-d. <br><b>ص.28</b>"
+    "en": "*Why:* narrowing the efferent arteriole raises the resistance after the glomerulus and pushes the glomerular pressure up, so GFR rises. Her printed key: 4-d. <br><b>p.28</b>",
+    "ar": "*السبب:* تضييق الصادر يرفع المقاومة بعد الكبيبة فيرفع الضغط الكبيبي ويزيد الترشيح. المفتاح المطبوع: 4-d. <br><b>ص.28</b>"
    }
   },
   {
    "q": {
-    "en": "Matching - Primary effect of angiotensin II on the kidney",
-    "ar": "مطابقة - الأثر الأساسي للأنجيوتنسين II على الكلية"
+    "en": "Which of the following correctly describes primary effect of angiotensin II on the kidney?",
+    "ar": "أي مما يلي يصف الأثر الأساسي للأنجيوتنسين II على الكلية وصفاً صحيحاً؟"
    },
    "opts": {
     "en": [
@@ -1413,14 +1413,14 @@ allLectures.push({
    },
    "correct": 1,
    "hint": {
-    "en": "*Why:* in the kidney angiotensin II constricts the efferent arteriole preferentially, which is how it keeps filtration going when pressure falls. Her printed matching key: 1-b. <br><b>p.17</b>",
-    "ar": "*السبب:* في الكلية يضيق الأنجيوتنسين II الشريان الصادر تفضيلياً، وبهذا يحفظ الترشيح عند هبوط الضغط. مفتاح المطابقة المطبوع: 1-b. <br><b>ص.17</b>"
+    "en": "*Why:* in the kidney angiotensin II constricts the efferent arteriole preferentially, which is how it keeps filtration going when pressure falls. Her printed key: 1-b. <br><b>p.17</b>",
+    "ar": "*السبب:* في الكلية يضيق الأنجيوتنسين II الشريان الصادر تفضيلياً، وبهذا يحفظ الترشيح عند هبوط الضغط. المفتاح المطبوع: 1-b. <br><b>ص.17</b>"
    }
   },
   {
    "q": {
-    "en": "Matching - Effect of aldosterone on the nephron",
-    "ar": "مطابقة - أثر الألدوستيرون على النفرون"
+    "en": "Which of the following correctly describes effect of aldosterone on the nephron?",
+    "ar": "أي مما يلي يصف أثر الألدوستيرون على النفرون وصفاً صحيحاً؟"
    },
    "opts": {
     "en": [
@@ -1438,14 +1438,14 @@ allLectures.push({
    },
    "correct": 0,
    "hint": {
-    "en": "*Why:* aldosterone acts on the principal cells of the late distal tubule and collecting duct: sodium back in, potassium out. Her printed matching key: 2-a. <br><b>p.43</b>",
-    "ar": "*السبب:* الألدوستيرون يعمل على الخلايا الرئيسية في الأنبوب البعيد الأخير والقناة الجامعة: صوديوم يعود وبوتاسيوم يخرج. مفتاح المطابقة المطبوع: 2-a. <br><b>ص.43</b>"
+    "en": "*Why:* aldosterone acts on the principal cells of the late distal tubule and collecting duct: sodium back in, potassium out. Her printed key: 2-a. <br><b>p.43</b>",
+    "ar": "*السبب:* الألدوستيرون يعمل على الخلايا الرئيسية في الأنبوب البعيد الأخير والقناة الجامعة: صوديوم يعود وبوتاسيوم يخرج. المفتاح المطبوع: 2-a. <br><b>ص.43</b>"
    }
   },
   {
    "q": {
-    "en": "Matching - Autoregulatory mechanism that maintains GFR in spite of changes in blood pressure",
-    "ar": "مطابقة - آلية الضبط الذاتي التي تحفظ معدل الترشيح رغم تغيرات الضغط"
+    "en": "Which of the following correctly describes autoregulatory mechanism that maintains GFR in spite of changes in blood pressure?",
+    "ar": "أي مما يلي يصف آلية الضبط الذاتي التي تحفظ معدل الترشيح رغم تغيرات الضغط وصفاً صحيحاً؟"
    },
    "opts": {
     "en": [
@@ -1463,14 +1463,14 @@ allLectures.push({
    },
    "correct": 2,
    "hint": {
-    "en": "*Why:* the macula densa senses filtrate sodium and releases a mediator that constricts or dilates the afferent arteriole, so GFR holds steady. Her printed matching key: 3-c. <br><b>p.16</b>",
-    "ar": "*السبب:* اللطخة الكثيفة تستشعر صوديوم الرشيح وتفرز وسيطاً يضيق أو يوسع الشريان الوارد فيبقى الترشيح ثابتاً. مفتاح المطابقة المطبوع: 3-c. <br><b>ص.16</b>"
+    "en": "*Why:* the macula densa senses filtrate sodium and releases a mediator that constricts or dilates the afferent arteriole, so GFR holds steady. Her printed key: 3-c. <br><b>p.16</b>",
+    "ar": "*السبب:* اللطخة الكثيفة تستشعر صوديوم الرشيح وتفرز وسيطاً يضيق أو يوسع الشريان الوارد فيبقى الترشيح ثابتاً. المفتاح المطبوع: 3-c. <br><b>ص.16</b>"
    }
   },
   {
    "q": {
-    "en": "Matching - Proximal tubule response to parathyroid hormone",
-    "ar": "مطابقة - استجابة الأنبوب القريب لهرمون جار الدرقية"
+    "en": "Which of the following correctly describes proximal tubule response to parathyroid hormone?",
+    "ar": "أي مما يلي يصف استجابة الأنبوب القريب لهرمون جار الدرقية وصفاً صحيحاً؟"
    },
    "opts": {
     "en": [
@@ -1488,14 +1488,14 @@ allLectures.push({
    },
    "correct": 3,
    "hint": {
-    "en": "*Why:* parathyroid hormone tunes calcium and phosphate handling and inhibits phosphate reabsorption, so phosphate leaves in the urine. Her printed matching key: 4-d. <br><b>p.39</b>",
-    "ar": "*السبب:* هرمون جار الدرقية يضبط الكالسيوم والفوسفات ويثبط امتصاص الفوسفات فيخرج في البول. مفتاح المطابقة المطبوع: 4-d. <br><b>ص.39</b>"
+    "en": "*Why:* parathyroid hormone tunes calcium and phosphate handling and inhibits phosphate reabsorption, so phosphate leaves in the urine. Her printed key: 4-d. <br><b>p.39</b>",
+    "ar": "*السبب:* هرمون جار الدرقية يضبط الكالسيوم والفوسفات ويثبط امتصاص الفوسفات فيخرج في البول. المفتاح المطبوع: 4-d. <br><b>ص.39</b>"
    }
   },
   {
    "q": {
-    "en": "Matching - Proximal tubule",
-    "ar": "مطابقة - الأنبوب القريب"
+    "en": "Which of the following correctly describes proximal tubule?",
+    "ar": "أي مما يلي يصف الأنبوب القريب وصفاً صحيحاً؟"
    },
    "opts": {
     "en": [
@@ -1513,14 +1513,14 @@ allLectures.push({
    },
    "correct": 0,
    "hint": {
-    "en": "*Why:* the proximal tubule reabsorbs 65-70% of the filtered water and solutes, more than any other segment. Her printed matching key: 1-a. <br><b>p.39</b>",
-    "ar": "*السبب:* الأنبوب القريب يمتص 65-70% من الماء والمواد المرشحة، أكثر من أي قطعة أخرى. مفتاح المطابقة المطبوع: 1-a. <br><b>ص.39</b>"
+    "en": "*Why:* the proximal tubule reabsorbs 65-70% of the filtered water and solutes, more than any other segment. Her printed key: 1-a. <br><b>p.39</b>",
+    "ar": "*السبب:* الأنبوب القريب يمتص 65-70% من الماء والمواد المرشحة، أكثر من أي قطعة أخرى. المفتاح المطبوع: 1-a. <br><b>ص.39</b>"
    }
   },
   {
    "q": {
-    "en": "Matching - Collecting duct principal cells",
-    "ar": "مطابقة - الخلايا الرئيسية في القناة الجامعة"
+    "en": "Which of the following correctly describes collecting duct principal cells?",
+    "ar": "أي مما يلي يصف الخلايا الرئيسية في القناة الجامعة وصفاً صحيحاً؟"
    },
    "opts": {
     "en": [
@@ -1544,8 +1544,8 @@ allLectures.push({
   },
   {
    "q": {
-    "en": "Matching - Thick ascending limb of Henle's loop",
-    "ar": "مطابقة - الفرع الصاعد السميك من عروة هنلي"
+    "en": "Which of the following correctly describes thick ascending limb of Henle's loop?",
+    "ar": "أي مما يلي يصف الفرع الصاعد السميك من عروة هنلي وصفاً صحيحاً؟"
    },
    "opts": {
     "en": [
@@ -1563,14 +1563,14 @@ allLectures.push({
    },
    "correct": 3,
    "hint": {
-    "en": "*Why:* the thick ascending limb is completely impermeable to water while it moves solutes out by active transport - that is what dilutes the tubular fluid. Her printed matching key: 3-d. <br><b>p.40</b>",
-    "ar": "*السبب:* الفرع الصاعد السميك غير نفاذ للماء تماماً بينما يخرج المواد المذابة بالنقل النشط - وبهذا يميع سائل الأنبوب. مفتاح المطابقة المطبوع: 3-d. <br><b>ص.40</b>"
+    "en": "*Why:* the thick ascending limb is completely impermeable to water while it moves solutes out by active transport - that is what dilutes the tubular fluid. Her printed key: 3-d. <br><b>p.40</b>",
+    "ar": "*السبب:* الفرع الصاعد السميك غير نفاذ للماء تماماً بينما يخرج المواد المذابة بالنقل النشط - وبهذا يميع سائل الأنبوب. المفتاح المطبوع: 3-d. <br><b>ص.40</b>"
    }
   },
   {
    "q": {
-    "en": "Matching - Antidiuretic hormone",
-    "ar": "مطابقة - الهرمون المضاد للتبول"
+    "en": "Which of the following correctly describes antidiuretic hormone?",
+    "ar": "أي مما يلي يصف الهرمون المضاد للتبول وصفاً صحيحاً؟"
    },
    "opts": {
     "en": [
@@ -1588,8 +1588,8 @@ allLectures.push({
    },
    "correct": 1,
    "hint": {
-    "en": "*Why:* ADH increases the water permeability of the late distal tubule and collecting duct. Her printed matching key: 4-b. <br><b>p.43</b>",
-    "ar": "*السبب:* ADH يزيد نفاذية الماء في الأنبوب البعيد الأخير والقناة الجامعة. مفتاح المطابقة المطبوع: 4-b. <br><b>ص.43</b>"
+    "en": "*Why:* ADH increases the water permeability of the late distal tubule and collecting duct. Her printed key: 4-b. <br><b>p.43</b>",
+    "ar": "*السبب:* ADH يزيد نفاذية الماء في الأنبوب البعيد الأخير والقناة الجامعة. المفتاح المطبوع: 4-b. <br><b>ص.43</b>"
    }
   }
  ]

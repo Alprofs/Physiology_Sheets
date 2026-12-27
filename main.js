@@ -36,6 +36,9 @@ const uiStrings = {
         termQBt: "أسئلة المصطلحات",
         partQBt: "أسئلة الأجزاء",
         essayQBt: "الأسئلة المقالية",
+        yearReviewBtn: "مراجعة امتحان السنة اللي فاتت",
+        yearReviewSub: "الأسئلة المقالية اللي جت السنة اللي فاتت، محاضرة بمحاضرة",
+        noSheetShort: "لا يوجد شيت لهذه المحاضرة",
         sheetQBt: "أسئلة شيت الدكتورة",
         sheetMatchBt: "تطابق شيت الدكتورة",
         sheetAnswerKey: "الإجابة",
@@ -95,6 +98,9 @@ const uiStrings = {
         termQBt: "Term questions",
         partQBt: "Part questions",
         essayQBt: "Written questions",
+        yearReviewBtn: "Last year's exam review",
+        yearReviewSub: "The essay questions that came last year, lecture by lecture",
+        noSheetShort: "No sheet for this lecture",
         sheetQBt: "Sheet questions",
         sheetMatchBt: "Sheet matching",
         sheetAnswerKey: "Answers",
@@ -179,7 +185,8 @@ function toggleLanguage() {
     } else if (activeId === 'qmenu-screen') {
         renderQuestionsMenu();
     } else if (activeId === 'essay-screen') {
-        if (essayView === 'sheetMatch') { renderSheetMatch(); } else { renderEssay(); }
+        if (essayView === 'yearReview') { renderYearReview(); }
+        else if (essayView === 'sheetMatch') { renderSheetMatch(); } else { renderEssay(); }
     } else if (activeId === 'revision-screen') {
         renderRevision();
     } else if (activeId === 'part-screen') {
@@ -259,6 +266,9 @@ function renderHome() {
     document.getElementById('home-pill').innerText = S.pill;
     document.getElementById('home-subtitle').innerText = S.subtitle;
     grid.innerHTML = '';
+    if (window.yearReview && window.yearReview.length) {
+        grid.appendChild(createModeCard(S.yearReviewBtn, S.yearReviewSub, REV_ICON, 'duo-card-purple', 'openYearReview()'));
+    }
 
     allLectures.forEach((lec, i) => {
         grid.appendChild(createModeCard(
@@ -305,14 +315,13 @@ function renderMenu() {
     document.getElementById('menu-title').innerText = currentLecData.title[currentLang];
     const grid = document.getElementById('menu-grid');
     grid.innerHTML = '';
-    grid.appendChild(createModeCard(S.termsBtn, `${currentLecData.terms.length} ${S.termsUnit}`, TERMS_ICON, 'duo-card-blue', `openTerms('${currentLecData.id}')`));
-    const pathState = loadPath(currentLecData.id);
-    const revSub = pathState.passed.length
-        ? `${S.pathProgressPrefix} ${pathState.passed.length} ${S.pathProgressMid} ${currentLecData.revision.length}`
-        : `${currentLecData.revision.length} ${S.partsUnit}`;
-    grid.appendChild(createModeCard(S.revBtn, revSub, REV_ICON, 'duo-card-green', `openRevision('${currentLecData.id}')`));
-    const totalQs = currentLecData.quiz.length + (currentLecData.sheetQuiz ? currentLecData.sheetQuiz.length : 0);
-    grid.appendChild(createModeCard(S.solveBtn, `${totalQs} ${S.qUnitMany}`, SOLVE_ICON, 'duo-card-orange', `openQuestionsMenu('${currentLecData.id}')`));
+    grid.appendChild(createModeCard(S.revBtn, `${currentLecData.revision.length} ${S.partsUnit}`, REV_ICON, 'duo-card-green', `openRevision('${currentLecData.id}')`));
+    const totalQs = (currentLecData.quiz ? currentLecData.quiz.length : 0) + (currentLecData.sheetQuiz ? currentLecData.sheetQuiz.length : 0);
+    if (totalQs) {
+        grid.appendChild(createModeCard(S.solveBtn, `${totalQs} ${S.qUnitMany}`, SOLVE_ICON, 'duo-card-orange', `startSheetQuiz('${currentLecData.id}')`));
+    } else {
+        grid.appendChild(createModeCard(S.solveBtn, S.noSheetShort, SOLVE_ICON, 'duo-card-blue', `openRevision('${currentLecData.id}')`));
+    }
 }
 
 // ==========================================================================
@@ -495,6 +504,12 @@ function renderRevision() {
             </button>`;
     });
 
+    if (lec.terms && lec.terms.length) {
+        const rows = lec.terms.map(function(t){ return '<tr><td class="term-en">' + t.en + '</td><td class="term-ar">' + t.ar + '</td></tr>'; }).join('');
+        html += '<div class="rev-section-card" style="border-color:#1CB0F6; box-shadow:0 4px 0 #1CB0F6; margin-top:14px;">'
+            + '<div class="rev-section-title" style="background:#1CB0F6;">' + S.termsTitle + '</div>'
+            + '<div class="rev-section-body"><table class="terms-table"><thead><tr><th>' + (currentLang === 'ar' ? 'المصطلح' : 'English term') + '</th><th>' + (currentLang === 'ar' ? 'المعنى' : 'Arabic') + '</th></tr></thead><tbody>' + rows + '</tbody></table></div></div>';
+    }
     board.innerHTML = html;
     const openCard = board.querySelector('.path-card.open');
     if (openCard) openCard.scrollIntoView({ block: 'nearest' });
@@ -652,6 +667,40 @@ function openEssay(lecId, pushHistory = true) {
     essayView = 'essay';
     navigateToScreen('essay-screen', pushHistory);
     renderEssay();
+}
+
+function openYearReview(pushHistory = true) {
+    essayView = 'yearReview';
+    navigateToScreen('essay-screen', pushHistory);
+    renderYearReview();
+}
+
+function renderYearReview() {
+    const S = uiStrings[currentLang];
+    document.getElementById('essay-title').innerText = S.yearReviewBtn;
+    const board = document.getElementById('essay-board');
+    board.innerHTML = '';
+    const pal = ['#1CB0F6', '#58CC02', '#FF9600', '#CE82FF', '#FF4B4B'];
+    (window.yearReview || []).forEach((item, index) => {
+        const c = pal[index % pal.length];
+        const card = document.createElement('div');
+        card.className = 'rev-section-card';
+        card.style.borderColor = c;
+        card.style.boxShadow = '0 4px 0 ' + c;
+        card.innerHTML = '<div class="rev-section-title" style="background:' + c + ';">'
+            + '<span class="essay-q-num">Q' + (index + 1) + '</span> ' + formatText(item.q[currentLang])
+            + '<div style="font-size:12px;font-weight:600;opacity:.9;margin-top:2px;">' + formatText(item.tag[currentLang]) + '</div></div>'
+            + '<div class="rev-section-body"><div class="rev-flip-card" style="border-color:' + c + ';" onclick="this.classList.toggle(\'open\')">'
+            + '<div class="rev-flip-header" style="color:' + c + ';"><span>' + S.modelAnswer + '</span><span class="rev-flip-icon" style="background:' + c + ';">▾</span></div>'
+            + '<div class="rev-flip-body">' + formatText(item.a[currentLang]) + '</div></div></div>';
+        board.appendChild(card);
+    });
+}
+
+function essayBack(pushHistory = true) {
+    if (essayView === 'yearReview') { goHome(pushHistory); return; }
+    if (essayView === 'sheetMatch') { openQuestionsMenu(currentLecData.id, pushHistory); return; }
+    openQuestionsMenu(currentLecData.id, pushHistory);
 }
 
 function renderEssay() {

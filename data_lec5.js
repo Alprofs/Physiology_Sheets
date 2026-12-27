@@ -1700,7 +1700,7 @@ allLectures.push({
   },
   {
    "q": {
-    "en": "Match: Acetylcholine",
+    "en": "Which of the following correctly describes acetylcholine?",
     "ar": "طابق: الأستيل كولين"
    },
    "opts": {
@@ -1731,13 +1731,13 @@ allLectures.push({
    },
    "correct": 4,
    "hint": {
-    "en": "*Why:* her own matching key for this group gives E for this item. <br><b>Her key</b> · matching part of the sheet.",
+    "en": "*Why:* her own key for this group gives E for this item. <br><b>Her key</b> · from her answer key.",
     "ar": "*السبب:* مفتاح التطابق الخاص بالدكتورة لهذه المجموعة يعطي E لهذا البند. <br><b>مفتاح الدكتورة</b> · جزء التطابق من الشيت."
    }
   },
   {
    "q": {
-    "en": "Match: Nicotinic receptor",
+    "en": "Which of the following correctly describes nicotinic receptor?",
     "ar": "طابق: المستقبل النيكوتيني"
    },
    "opts": {
@@ -1768,13 +1768,13 @@ allLectures.push({
    },
    "correct": 1,
    "hint": {
-    "en": "*Why:* her own matching key for this group gives B for this item. <br><b>Her key</b> · matching part of the sheet.",
+    "en": "*Why:* her own key for this group gives B for this item. <br><b>Her key</b> · from her answer key.",
     "ar": "*السبب:* مفتاح التطابق الخاص بالدكتورة لهذه المجموعة يعطي B لهذا البند. <br><b>مفتاح الدكتورة</b> · جزء التطابق من الشيت."
    }
   },
   {
    "q": {
-    "en": "Match: Acetylcholinesterase",
+    "en": "Which of the following correctly describes acetylcholinesterase?",
     "ar": "طابق: إنزيم الأستيل كولين إستراز"
    },
    "opts": {
@@ -1805,13 +1805,13 @@ allLectures.push({
    },
    "correct": 3,
    "hint": {
-    "en": "*Why:* her own matching key for this group gives D for this item. <br><b>Her key</b> · matching part of the sheet.",
+    "en": "*Why:* her own key for this group gives D for this item. <br><b>Her key</b> · from her answer key.",
     "ar": "*السبب:* مفتاح التطابق الخاص بالدكتورة لهذه المجموعة يعطي D لهذا البند. <br><b>مفتاح الدكتورة</b> · جزء التطابق من الشيت."
    }
   },
   {
    "q": {
-    "en": "Match: T-tubule",
+    "en": "Which of the following correctly describes t-tubule?",
     "ar": "طابق: الأنبوب المستعرض"
    },
    "opts": {
@@ -1842,13 +1842,13 @@ allLectures.push({
    },
    "correct": 7,
    "hint": {
-    "en": "*Why:* her own matching key for this group gives H for this item. <br><b>Her key</b> · matching part of the sheet.",
+    "en": "*Why:* her own key for this group gives H for this item. <br><b>Her key</b> · from her answer key.",
     "ar": "*السبب:* مفتاح التطابق الخاص بالدكتورة لهذه المجموعة يعطي H لهذا البند. <br><b>مفتاح الدكتورة</b> · جزء التطابق من الشيت."
    }
   },
   {
    "q": {
-    "en": "Match: Dihydropyridine receptor",
+    "en": "Which of the following correctly describes dihydropyridine receptor?",
     "ar": "طابق: مستقبل داي هيدروبيريدين"
    },
    "opts": {
@@ -1879,13 +1879,13 @@ allLectures.push({
    },
    "correct": 0,
    "hint": {
-    "en": "*Why:* her own matching key for this group gives A for this item. <br><b>Her key</b> · matching part of the sheet.",
+    "en": "*Why:* her own key for this group gives A for this item. <br><b>Her key</b> · from her answer key.",
     "ar": "*السبب:* مفتاح التطابق الخاص بالدكتورة لهذه المجموعة يعطي A لهذا البند. <br><b>مفتاح الدكتورة</b> · جزء التطابق من الشيت."
    }
   },
   {
    "q": {
-    "en": "Match: Ryanodine receptor",
+    "en": "Which of the following correctly describes ryanodine receptor?",
     "ar": "طابق: مستقبل الريانودين"
    },
    "opts": {
@@ -1916,13 +1916,13 @@ allLectures.push({
    },
    "correct": 5,
    "hint": {
-    "en": "*Why:* her own matching key for this group gives F for this item. <br><b>Her key</b> · matching part of the sheet.",
+    "en": "*Why:* her own key for this group gives F for this item. <br><b>Her key</b> · from her answer key.",
     "ar": "*السبب:* مفتاح التطابق الخاص بالدكتورة لهذه المجموعة يعطي F لهذا البند. <br><b>مفتاح الدكتورة</b> · جزء التطابق من الشيت."
    }
   },
   {
    "q": {
-    "en": "Match: Troponin C",
+    "en": "Which of the following correctly describes troponin C?",
     "ar": "طابق: التروبونين C"
    },
    "opts": {
@@ -1953,13 +1953,13 @@ allLectures.push({
    },
    "correct": 2,
    "hint": {
-    "en": "*Why:* her own matching key for this group gives C for this item. <br><b>Her key</b> · matching part of the sheet.",
+    "en": "*Why:* her own key for this group gives C for this item. <br><b>Her key</b> · from her answer key.",
     "ar": "*السبب:* مفتاح التطابق الخاص بالدكتورة لهذه المجموعة يعطي C لهذا البند. <br><b>مفتاح الدكتورة</b> · جزء التطابق من الشيت."
    }
   },
   {
    "q": {
-    "en": "Match: Tropomyosin",
+    "en": "Which of the following correctly describes tropomyosin?",
     "ar": "طابق: التروبوميوزين"
    },
    "opts": {
@@ -1990,13 +1990,13 @@ allLectures.push({
    },
    "correct": 6,
    "hint": {
-    "en": "*Why:* her own matching key for this group gives G for this item. <br><b>Her key</b> · matching part of the sheet.",
+    "en": "*Why:* her own key for this group gives G for this item. <br><b>Her key</b> · from her answer key.",
     "ar": "*السبب:* مفتاح التطابق الخاص بالدكتورة لهذه المجموعة يعطي G لهذا البند. <br><b>مفتاح الدكتورة</b> · جزء التطابق من الشيت."
    }
   },
   {
    "q": {
-    "en": "Match: SERCA pump",
+    "en": "Which of the following correctly describes SERCA pump?",
     "ar": "طابق: مضخة SERCA"
    },
    "opts": {
@@ -2027,13 +2027,13 @@ allLectures.push({
    },
    "correct": 8,
    "hint": {
-    "en": "*Why:* her own matching key for this group gives I for this item. <br><b>Her key</b> · matching part of the sheet.",
+    "en": "*Why:* her own key for this group gives I for this item. <br><b>Her key</b> · from her answer key.",
     "ar": "*السبب:* مفتاح التطابق الخاص بالدكتورة لهذه المجموعة يعطي I لهذا البند. <br><b>مفتاح الدكتورة</b> · جزء التطابق من الشيت."
    }
   },
   {
    "q": {
-    "en": "Match: ATP",
+    "en": "Which of the following correctly describes ATP?",
     "ar": "طابق: ATP"
    },
    "opts": {
@@ -2064,7 +2064,7 @@ allLectures.push({
    },
    "correct": 9,
    "hint": {
-    "en": "*Why:* her own matching key for this group gives J for this item. <br><b>Her key</b> · matching part of the sheet.",
+    "en": "*Why:* her own key for this group gives J for this item. <br><b>Her key</b> · from her answer key.",
     "ar": "*السبب:* مفتاح التطابق الخاص بالدكتورة لهذه المجموعة يعطي J لهذا البند. <br><b>مفتاح الدكتورة</b> · جزء التطابق من الشيت."
    }
   }

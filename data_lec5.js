@@ -477,8 +477,8 @@ allLectures.push({
       "ar": "اشرح آلية استثارة العضلة الهيكلية."
      },
      "content": {
-      "en": "1) The action potential reaches the motor nerve ending, opens voltage-gated Ca²⁺ channels and Ca²⁺ enters. 2) Ca²⁺ stimulates exocytosis of acetylcholine vesicles into the synaptic cleft. 3) ACh binds receptors on the muscle membrane, Na⁺ enters and an end plate potential is produced. 4) The end plate potential reaches threshold and generates the muscle action potential. <i>p.17.</i>",
-      "ar": "1) جهد الفعل يصل لنهاية العصب الحركي فيفتح قنوات الكالسيوم ويدخل. 2) الكالسيوم يحفز إفراز حويصلات الأستيل كولين في الشق. 3) الأستيل كولين يرتبط بالمستقبلات فيدخل الصوديوم ويتكون جهد الصفيحة النهائية. 4) الجهد يصل للعتبة فيتولد جهد فعل العضلة. <i>ص.17.</i>"
+      "en": "<ol><li>The action potential reaches the motor nerve ending, opens voltage-gated Ca²⁺ channels and Ca²⁺ enters. 2) Ca²⁺ stimulates exocytosis of acetylcholine vesicles into the synaptic cleft. 3) ACh binds receptors on the muscle membrane, Na⁺ enters and an end plate potential is produced. 4) The end plate potential reaches threshold and generates the muscle action potential. <i>p.17.</i></li></ol>",
+      "ar": "<ol><li>جهد الفعل يصل لنهاية العصب الحركي فيفتح قنوات الكالسيوم ويدخل. 2) الكالسيوم يحفز إفراز حويصلات الأستيل كولين في الشق. 3) الأستيل كولين يرتبط بالمستقبلات فيدخل الصوديوم ويتكون جهد الصفيحة النهائية. 4) الجهد يصل للعتبة فيتولد جهد فعل العضلة. <i>ص.17.</i></li></ol>"
      }
     },
     {

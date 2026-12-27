@@ -21,7 +21,7 @@ let gatedPart = -1;
 let gatedQuizActive = false;
 let currentQuizLecId = null;
 
-function progKey(lecId) { return 'phys_sheets_prog_' + lecId; }
+function progKey(lecId) { return 'phys_sheets_prog2_' + lecId; }
 function loadProgress(lecId) {
     try {
         const raw = localStorage.getItem(progKey(lecId));

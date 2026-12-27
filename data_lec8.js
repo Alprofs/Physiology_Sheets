@@ -1197,8 +1197,8 @@ allLectures.push({
    },
    "correct": 3,
    "hint": {
-    "en": "*Why:* in heavy smokers surfactant is *decreased*, not increased - her own matching group puts heavy smoking with decreased surfactant. The other three are the lecture's facts word for word. <br><b>p.18-19</b> · her answer key (answer d).",
-    "ar": "*السبب:* في المدخنين بكثافة السرفكتانت *يقل* لا يزيد - ومجموعة المطابقة في شيت الدكتورة تضع التدخين الكثيف مع نقص السرفكتانت. والثلاثة الباقية حقائق المحاضرة حرفياً. <br><b>ص.18-19</b> · مفتاح الدكتورة (الإجابة d)."
+    "en": "*Why:* in heavy smokers surfactant is *decreased*, not increased - her own key puts heavy smoking with decreased surfactant. The other three are the lecture's facts word for word. <br><b>p.18-19</b> · her answer key (answer d).",
+    "ar": "*السبب:* في المدخنين بكثافة السرفكتانت *يقل* لا يزيد - ومفتاح الدكتورة في الشيت يضع التدخين الكثيف مع نقص السرفكتانت. والثلاثة الباقية حقائق المحاضرة حرفياً. <br><b>ص.18-19</b> · مفتاح الدكتورة (الإجابة d)."
    }
   },
   {
@@ -1278,8 +1278,8 @@ allLectures.push({
   },
   {
    "q": {
-    "en": "Matching - Dorsal respiratory group (medulla)",
-    "ar": "مطابقة - المجموعة الظهرية (النخاع)"
+    "en": "Which of the following correctly describes dorsal respiratory group (medulla)?",
+    "ar": "أي مما يلي يصف المجموعة الظهرية (النخاع) وصفاً صحيحاً؟"
    },
    "opts": {
     "en": [
@@ -1297,14 +1297,14 @@ allLectures.push({
    },
    "correct": 1,
    "hint": {
-    "en": "*Why:* the dorsal group is made mainly of inspiratory neurons and generates the basic rhythm. Her matching key: 1-B. <br><b>p.21</b>",
-    "ar": "*السبب:* المجموعة الظهرية معظمها خلايا شهيقية وتولّد النظم الأساسي. مفتاح المطابقة: 1-B. <br><b>ص.21</b>"
+    "en": "*Why:* the dorsal group is made mainly of inspiratory neurons and generates the basic rhythm. Her answer key: 1-B. <br><b>p.21</b>",
+    "ar": "*السبب:* المجموعة الظهرية معظمها خلايا شهيقية وتولّد النظم الأساسي. مفتاح الإجابة: 1-B. <br><b>ص.21</b>"
    }
   },
   {
    "q": {
-    "en": "Matching - Ventral respiratory group (medulla)",
-    "ar": "مطابقة - المجموعة البطنية (النخاع)"
+    "en": "Which of the following correctly describes ventral respiratory group (medulla)?",
+    "ar": "أي مما يلي يصف المجموعة البطنية (النخاع) وصفاً صحيحاً؟"
    },
    "opts": {
     "en": [
@@ -1322,14 +1322,14 @@ allLectures.push({
    },
    "correct": 3,
    "hint": {
-    "en": "*Why:* the ventral group has no role in quiet breathing and acts as an overdrive for forced expiration. Her matching key: 2-D. <br><b>p.21</b>",
-    "ar": "*السبب:* المجموعة البطنية لا دور لها في التنفس الهادئ وتعمل كآلية زيادة للزفير القسري. مفتاح المطابقة: 2-D. <br><b>ص.21</b>"
+    "en": "*Why:* the ventral group has no role in quiet breathing and acts as an overdrive for forced expiration. Her answer key: 2-D. <br><b>p.21</b>",
+    "ar": "*السبب:* المجموعة البطنية لا دور لها في التنفس الهادئ وتعمل كآلية زيادة للزفير القسري. مفتاح الإجابة: 2-D. <br><b>ص.21</b>"
    }
   },
   {
    "q": {
-    "en": "Matching - Pneumotaxic center (pons)",
-    "ar": "مطابقة - المركز الهوائي (الجسر)"
+    "en": "Which of the following correctly describes pneumotaxic center (pons)?",
+    "ar": "أي مما يلي يصف المركز الهوائي (الجسر) وصفاً صحيحاً؟"
    },
    "opts": {
     "en": [
@@ -1347,14 +1347,14 @@ allLectures.push({
    },
    "correct": 2,
    "hint": {
-    "en": "*Why:* it controls the switch-off point and inhibits inspiration. Her matching key: 3-C. <br><b>p.22</b>",
-    "ar": "*السبب:* يتحكم في نقطة الإيقاف ويثبط الشهيق. مفتاح المطابقة: 3-C. <br><b>ص.22</b>"
+    "en": "*Why:* it controls the switch-off point and inhibits inspiration. Her answer key: 3-C. <br><b>p.22</b>",
+    "ar": "*السبب:* يتحكم في نقطة الإيقاف ويثبط الشهيق. مفتاح الإجابة: 3-C. <br><b>ص.22</b>"
    }
   },
   {
    "q": {
-    "en": "Matching - Apneustic center (pons)",
-    "ar": "مطابقة - المركز الأبنيوستي (الجسر)"
+    "en": "Which of the following correctly describes apneustic center (pons)?",
+    "ar": "أي مما يلي يصف المركز الأبنيوستي (الجسر) وصفاً صحيحاً؟"
    },
    "opts": {
     "en": [
@@ -1372,14 +1372,14 @@ allLectures.push({
    },
    "correct": 0,
    "hint": {
-    "en": "*Why:* it signals the dorsal group to delay switching off inspiration, so it prolongs it. Her matching key: 4-A. <br><b>p.22</b>",
-    "ar": "*السبب:* يرسل للمجموعة الظهرية لتأخير إيقاف الشهيق فيطيله. مفتاح المطابقة: 4-A. <br><b>ص.22</b>"
+    "en": "*Why:* it signals the dorsal group to delay switching off inspiration, so it prolongs it. Her answer key: 4-A. <br><b>p.22</b>",
+    "ar": "*السبب:* يرسل للمجموعة الظهرية لتأخير إيقاف الشهيق فيطيله. مفتاح الإجابة: 4-A. <br><b>ص.22</b>"
    }
   },
   {
    "q": {
-    "en": "Matching - Central chemoreceptors",
-    "ar": "مطابقة - المستقبلات الكيميائية المركزية"
+    "en": "Which of the following correctly describes central chemoreceptors?",
+    "ar": "أي مما يلي يصف المستقبلات الكيميائية المركزية وصفاً صحيحاً؟"
    },
    "opts": {
     "en": [
@@ -1397,14 +1397,14 @@ allLectures.push({
    },
    "correct": 1,
    "hint": {
-    "en": "*Why:* they sit on the ventral surface of the medulla and answer to CSF H+ formed from CO2. Her matching key: 1-B. <br><b>p.23</b>",
-    "ar": "*السبب:* تقع على السطح البطني للنخاع وتستجيب لـ H+ المتكون من CO2 في السائل المخي. مفتاح المطابقة: 1-B. <br><b>ص.23</b>"
+    "en": "*Why:* they sit on the ventral surface of the medulla and answer to CSF H+ formed from CO2. Her answer key: 1-B. <br><b>p.23</b>",
+    "ar": "*السبب:* تقع على السطح البطني للنخاع وتستجيب لـ H+ المتكون من CO2 في السائل المخي. مفتاح الإجابة: 1-B. <br><b>ص.23</b>"
    }
   },
   {
    "q": {
-    "en": "Matching - Peripheral chemoreceptors",
-    "ar": "مطابقة - المستقبلات الكيميائية الطرفية"
+    "en": "Which of the following correctly describes peripheral chemoreceptors?",
+    "ar": "أي مما يلي يصف المستقبلات الكيميائية الطرفية وصفاً صحيحاً؟"
    },
    "opts": {
     "en": [
@@ -1422,14 +1422,14 @@ allLectures.push({
    },
    "correct": 2,
    "hint": {
-    "en": "*Why:* the peripheral receptors are the carotid and aortic bodies, most sensitive to a fall in PaO2. Her matching key: 2-C. <br><b>p.25</b>",
-    "ar": "*السبب:* الطرفية هي الجسمان السباتي والأبهري، وأشدها حساسية لنقص ضغط الأكسجين. مفتاح المطابقة: 2-C. <br><b>ص.25</b>"
+    "en": "*Why:* the peripheral receptors are the carotid and aortic bodies, most sensitive to a fall in PaO2. Her answer key: 2-C. <br><b>p.25</b>",
+    "ar": "*السبب:* الطرفية هي الجسمان السباتي والأبهري، وأشدها حساسية لنقص ضغط الأكسجين. مفتاح الإجابة: 2-C. <br><b>ص.25</b>"
    }
   },
   {
    "q": {
-    "en": "Matching - Carotid body afferent fibers",
-    "ar": "مطابقة - الألياف الحسية للجسم السباتي"
+    "en": "Which of the following correctly describes carotid body afferent fibers?",
+    "ar": "أي مما يلي يصف الألياف الحسية للجسم السباتي وصفاً صحيحاً؟"
    },
    "opts": {
     "en": [
@@ -1447,14 +1447,14 @@ allLectures.push({
    },
    "correct": 3,
    "hint": {
-    "en": "*Why:* the carotid body sends its afferents in the glossopharyngeal (Hering's) nerve, while the aortic body uses the vagus. Her matching key: 3-D. <br><b>p.23</b>",
-    "ar": "*السبب:* الجسم السباتي يرسل أليافه في العصب البلعومي اللساني (عصب هيرينج)، أما الجسم الأبهري فيستخدم المبهم. مفتاح المطابقة: 3-D. <br><b>ص.23</b>"
+    "en": "*Why:* the carotid body sends its afferents in the glossopharyngeal (Hering's) nerve, while the aortic body uses the vagus. Her answer key: 3-D. <br><b>p.23</b>",
+    "ar": "*السبب:* الجسم السباتي يرسل أليافه في العصب البلعومي اللساني (عصب هيرينج)، أما الجسم الأبهري فيستخدم المبهم. مفتاح الإجابة: 3-D. <br><b>ص.23</b>"
    }
   },
   {
    "q": {
-    "en": "Matching - Aortic body afferent fibers",
-    "ar": "مطابقة - الألياف الحسية للجسم الأبهري"
+    "en": "Which of the following correctly describes aortic body afferent fibers?",
+    "ar": "أي مما يلي يصف الألياف الحسية للجسم الأبهري وصفاً صحيحاً؟"
    },
    "opts": {
     "en": [
@@ -1472,14 +1472,14 @@ allLectures.push({
    },
    "correct": 0,
    "hint": {
-    "en": "*Why:* the aortic body afferents run in the vagus. Her matching key: 4-A. <br><b>p.23</b>",
-    "ar": "*السبب:* ألياف الجسم الأبهري تسير في العصب المبهم. مفتاح المطابقة: 4-A. <br><b>ص.23</b>"
+    "en": "*Why:* the aortic body afferents run in the vagus. Her answer key: 4-A. <br><b>p.23</b>",
+    "ar": "*السبب:* ألياف الجسم الأبهري تسير في العصب المبهم. مفتاح الإجابة: 4-A. <br><b>ص.23</b>"
    }
   },
   {
    "q": {
-    "en": "Matching - Hypoxic hypoxia",
-    "ar": "مطابقة - نقص الأكسجة النقصي"
+    "en": "Which of the following correctly describes hypoxic hypoxia?",
+    "ar": "أي مما يلي يصف نقص الأكسجة النقصي وصفاً صحيحاً؟"
    },
    "opts": {
     "en": [
@@ -1497,14 +1497,14 @@ allLectures.push({
    },
    "correct": 1,
    "hint": {
-    "en": "*Why:* hypoxic hypoxia means not enough O2 reaches the alveoli, so arterial PO2 is low - high altitude, pneumonia, failure of respiratory movement. Her matching key: 1-B. <br><b>p.26</b>",
-    "ar": "*السبب:* النقصي معناه عدم وصول أكسجين كافٍ للحويصلات فينخفض الضغط الشرياني - المرتفعات والالتهاب الرئوي وفشل الحركة التنفسية. مفتاح المطابقة: 1-B. <br><b>ص.26</b>"
+    "en": "*Why:* hypoxic hypoxia means not enough O2 reaches the alveoli, so arterial PO2 is low - high altitude, pneumonia, failure of respiratory movement. Her answer key: 1-B. <br><b>p.26</b>",
+    "ar": "*السبب:* النقصي معناه عدم وصول أكسجين كافٍ للحويصلات فينخفض الضغط الشرياني - المرتفعات والالتهاب الرئوي وفشل الحركة التنفسية. مفتاح الإجابة: 1-B. <br><b>ص.26</b>"
    }
   },
   {
    "q": {
-    "en": "Matching - Anemic hypoxia",
-    "ar": "مطابقة - نقص الأكسجة الأنيمي"
+    "en": "Which of the following correctly describes anemic hypoxia?",
+    "ar": "أي مما يلي يصف نقص الأكسجة الأنيمي وصفاً صحيحاً؟"
    },
    "opts": {
     "en": [
@@ -1522,14 +1522,14 @@ allLectures.push({
    },
    "correct": 3,
    "hint": {
-    "en": "*Why:* the carrier is deficient or abnormal, so PO2 is normal while the O2 content is low. Her matching key: 2-D. <br><b>p.27</b>",
-    "ar": "*السبب:* الحامل ناقص أو غير طبيعي، فيكون الضغط طبيعياً والمحتوى منخفضاً. مفتاح المطابقة: 2-D. <br><b>ص.27</b>"
+    "en": "*Why:* the carrier is deficient or abnormal, so PO2 is normal while the O2 content is low. Her answer key: 2-D. <br><b>p.27</b>",
+    "ar": "*السبب:* الحامل ناقص أو غير طبيعي، فيكون الضغط طبيعياً والمحتوى منخفضاً. مفتاح الإجابة: 2-D. <br><b>ص.27</b>"
    }
   },
   {
    "q": {
-    "en": "Matching - Stagnant hypoxia",
-    "ar": "مطابقة - نقص الأكسجة الركودي"
+    "en": "Which of the following correctly describes stagnant hypoxia?",
+    "ar": "أي مما يلي يصف نقص الأكسجة الركودي وصفاً صحيحاً؟"
    },
    "opts": {
     "en": [
@@ -1547,14 +1547,14 @@ allLectures.push({
    },
    "correct": 2,
    "hint": {
-    "en": "*Why:* stagnant means the flow itself is reduced - heart failure generally, thrombosis locally. Her matching key: 3-C. <br><b>p.27</b>",
-    "ar": "*السبب:* الركودي معناه نقص السريان نفسه - هبوط القلب عاماً والتجلط موضعياً. مفتاح المطابقة: 3-C. <br><b>ص.27</b>"
+    "en": "*Why:* stagnant means the flow itself is reduced - heart failure generally, thrombosis locally. Her answer key: 3-C. <br><b>p.27</b>",
+    "ar": "*السبب:* الركودي معناه نقص السريان نفسه - هبوط القلب عاماً والتجلط موضعياً. مفتاح الإجابة: 3-C. <br><b>ص.27</b>"
    }
   },
   {
    "q": {
-    "en": "Matching - Histotoxic hypoxia",
-    "ar": "مطابقة - نقص الأكسجة السمي النسيجي"
+    "en": "Which of the following correctly describes histotoxic hypoxia?",
+    "ar": "أي مما يلي يصف نقص الأكسجة السمي النسيجي وصفاً صحيحاً؟"
    },
    "opts": {
     "en": [
@@ -1572,14 +1572,14 @@ allLectures.push({
    },
    "correct": 0,
    "hint": {
-    "en": "*Why:* cyanide inhibits cytochrome oxidase, so the cell cannot use the O2 that is delivered. Her matching key: 4-A. <br><b>p.28</b>",
-    "ar": "*السبب:* السيانيد يثبط سيتوكروم أوكسيديز فلا تستطيع الخلية استخدام الأكسجين الواصل. مفتاح المطابقة: 4-A. <br><b>ص.28</b>"
+    "en": "*Why:* cyanide inhibits cytochrome oxidase, so the cell cannot use the O2 that is delivered. Her answer key: 4-A. <br><b>p.28</b>",
+    "ar": "*السبب:* السيانيد يثبط سيتوكروم أوكسيديز فلا تستطيع الخلية استخدام الأكسجين الواصل. مفتاح الإجابة: 4-A. <br><b>ص.28</b>"
    }
   },
   {
    "q": {
-    "en": "Matching - Tidal volume",
-    "ar": "مطابقة - الحجم المدّي"
+    "en": "Which of the following correctly describes tidal volume?",
+    "ar": "أي مما يلي يصف الحجم المدّي وصفاً صحيحاً؟"
    },
    "opts": {
     "en": [
@@ -1599,14 +1599,14 @@ allLectures.push({
    },
    "correct": 0,
    "hint": {
-    "en": "*Why:* the tidal volume is the 500 ml of one quiet breath. Her matching key: 1-A. <br><b>p.14</b>",
-    "ar": "*السبب:* الحجم المدّي هو 500 مل في نفس هادئ. مفتاح المطابقة: 1-A. <br><b>ص.14</b>"
+    "en": "*Why:* the tidal volume is the 500 ml of one quiet breath. Her answer key: 1-A. <br><b>p.14</b>",
+    "ar": "*السبب:* الحجم المدّي هو 500 مل في نفس هادئ. مفتاح الإجابة: 1-A. <br><b>ص.14</b>"
    }
   },
   {
    "q": {
-    "en": "Matching - Dead space",
-    "ar": "مطابقة - الفراغ الميت"
+    "en": "Which of the following correctly describes dead space?",
+    "ar": "أي مما يلي يصف الفراغ الميت وصفاً صحيحاً؟"
    },
    "opts": {
     "en": [
@@ -1626,14 +1626,14 @@ allLectures.push({
    },
    "correct": 2,
    "hint": {
-    "en": "*Why:* the 150 ml filling the conducting zone is the anatomical dead space. Her matching key: 2-C. <br><b>p.15</b>",
-    "ar": "*السبب:* 150 مل التي تملأ المنطقة الموصلة هي الفراغ الميت التشريحي. مفتاح المطابقة: 2-C. <br><b>ص.15</b>"
+    "en": "*Why:* the 150 ml filling the conducting zone is the anatomical dead space. Her answer key: 2-C. <br><b>p.15</b>",
+    "ar": "*السبب:* 150 مل التي تملأ المنطقة الموصلة هي الفراغ الميت التشريحي. مفتاح الإجابة: 2-C. <br><b>ص.15</b>"
    }
   },
   {
    "q": {
-    "en": "Matching - Tachypnea",
-    "ar": "مطابقة - تسرع التنفس"
+    "en": "Which of the following correctly describes tachypnea?",
+    "ar": "أي مما يلي يصف تسرع التنفس وصفاً صحيحاً؟"
    },
    "opts": {
     "en": [
@@ -1653,14 +1653,14 @@ allLectures.push({
    },
    "correct": 4,
    "hint": {
-    "en": "*Why:* tachypnea is rapid breathing. Her matching key: 3-E. <br><b>p.9</b>",
-    "ar": "*السبب:* تسرع التنفس هو التنفس السريع. مفتاح المطابقة: 3-E. <br><b>ص.9</b>"
+    "en": "*Why:* tachypnea is rapid breathing. Her answer key: 3-E. <br><b>p.9</b>",
+    "ar": "*السبب:* تسرع التنفس هو التنفس السريع. مفتاح الإجابة: 3-E. <br><b>ص.9</b>"
    }
   },
   {
    "q": {
-    "en": "Matching - Hypoventilation",
-    "ar": "مطابقة - نقص التهوية"
+    "en": "Which of the following correctly describes hypoventilation?",
+    "ar": "أي مما يلي يصف نقص التهوية وصفاً صحيحاً؟"
    },
    "opts": {
     "en": [
@@ -1680,14 +1680,14 @@ allLectures.push({
    },
    "correct": 3,
    "hint": {
-    "en": "*Why:* too little ventilation lets CO2 accumulate, so PCO2 rises. Her matching key: 4-D. <br><b>p.25</b>",
-    "ar": "*السبب:* التهوية الأقل من اللازم تسمح بتراكم CO2 فيرتفع ضغطه. مفتاح المطابقة: 4-D. <br><b>ص.25</b>"
+    "en": "*Why:* too little ventilation lets CO2 accumulate, so PCO2 rises. Her answer key: 4-D. <br><b>p.25</b>",
+    "ar": "*السبب:* التهوية الأقل من اللازم تسمح بتراكم CO2 فيرتفع ضغطه. مفتاح الإجابة: 4-D. <br><b>ص.25</b>"
    }
   },
   {
    "q": {
-    "en": "Matching - Apnea",
-    "ar": "مطابقة - انقطاع النفس"
+    "en": "Which of the following correctly describes apnea?",
+    "ar": "أي مما يلي يصف انقطاع النفس وصفاً صحيحاً؟"
    },
    "opts": {
     "en": [
@@ -1707,14 +1707,14 @@ allLectures.push({
    },
    "correct": 1,
    "hint": {
-    "en": "*Why:* apnea is a temporary stop of breathing. Her matching key: 5-B. <br><b>p.9</b>",
-    "ar": "*السبب:* انقطاع النفس هو توقف مؤقت للتنفس. مفتاح المطابقة: 5-B. <br><b>ص.9</b>"
+    "en": "*Why:* apnea is a temporary stop of breathing. Her answer key: 5-B. <br><b>p.9</b>",
+    "ar": "*السبب:* انقطاع النفس هو توقف مؤقت للتنفس. مفتاح الإجابة: 5-B. <br><b>ص.9</b>"
    }
   },
   {
    "q": {
-    "en": "Matching - Produced by (surfactant)",
-    "ar": "مطابقة - يُنتج بواسطة (السرفكتانت)"
+    "en": "By which cells is surfactant produced?",
+    "ar": "ما الخلايا التي تنتج السرفكتانت؟"
    },
    "opts": {
     "en": [
@@ -1734,14 +1734,14 @@ allLectures.push({
    },
    "correct": 2,
    "hint": {
-    "en": "*Why:* surfactant is produced by the type II alveolar cells. Her matching key: 1-C. <br><b>p.18</b>",
-    "ar": "*السبب:* السرفكتانت تنتجه الخلايا الحويصلية من النوع الثاني. مفتاح المطابقة: 1-C. <br><b>ص.18</b>"
+    "en": "*Why:* surfactant is produced by the type II alveolar cells. Her answer key: 1-C. <br><b>p.18</b>",
+    "ar": "*السبب:* السرفكتانت تنتجه الخلايا الحويصلية من النوع الثاني. مفتاح الإجابة: 1-C. <br><b>ص.18</b>"
    }
   },
   {
    "q": {
-    "en": "Matching - Chemical nature (surfactant)",
-    "ar": "مطابقة - الطبيعة الكيميائية (السرفكتانت)"
+    "en": "What is the chemical nature of surfactant?",
+    "ar": "ما الطبيعة الكيميائية للسرفكتانت؟"
    },
    "opts": {
     "en": [
@@ -1761,14 +1761,14 @@ allLectures.push({
    },
    "correct": 4,
    "hint": {
-    "en": "*Why:* it is a complex of phospholipid, apoprotein and Ca2+, i.e. a lipoprotein. Her matching key: 2-E. <br><b>p.18</b>",
-    "ar": "*السبب:* مركب من فوسفوليبيد وأبوليبوبروتين وكالسيوم، أي ليبوبروتين. مفتاح المطابقة: 2-E. <br><b>ص.18</b>"
+    "en": "*Why:* it is a complex of phospholipid, apoprotein and Ca2+, i.e. a lipoprotein. Her answer key: 2-E. <br><b>p.18</b>",
+    "ar": "*السبب:* مركب من فوسفوليبيد وأبوليبوبروتين وكالسيوم، أي ليبوبروتين. مفتاح الإجابة: 2-E. <br><b>ص.18</b>"
    }
   },
   {
    "q": {
-    "en": "Matching - Main action (surfactant)",
-    "ar": "مطابقة - الفعل الأساسي (السرفكتانت)"
+    "en": "What is the main action of surfactant?",
+    "ar": "ما الفعل الأساسي للسرفكتانت؟"
    },
    "opts": {
     "en": [
@@ -1788,14 +1788,14 @@ allLectures.push({
    },
    "correct": 0,
    "hint": {
-    "en": "*Why:* it lowers surface tension, which reduces the work of breathing and prevents collapse. Her matching key: 3-A. <br><b>p.18</b>",
-    "ar": "*السبب:* يقلل التوتر السطحي فيقلل مجهود التنفس ويمنع الانخماص. مفتاح المطابقة: 3-A. <br><b>ص.18</b>"
+    "en": "*Why:* it lowers surface tension, which reduces the work of breathing and prevents collapse. Her answer key: 3-A. <br><b>p.18</b>",
+    "ar": "*السبب:* يقلل التوتر السطحي فيقلل مجهود التنفس ويمنع الانخماص. مفتاح الإجابة: 3-A. <br><b>ص.18</b>"
    }
   },
   {
    "q": {
-    "en": "Matching - Deficiency causes (surfactant)",
-    "ar": "مطابقة - النقص يسبب (السرفكتانت)"
+    "en": "What does a deficiency of surfactant cause?",
+    "ar": "ما الذي يسببه نقص السرفكتانت؟"
    },
    "opts": {
     "en": [
@@ -1815,14 +1815,14 @@ allLectures.push({
    },
    "correct": 1,
    "hint": {
-    "en": "*Why:* without surfactant lung expansion after birth is very difficult: respiratory distress syndrome. Her matching key: 4-B. <br><b>p.19</b>",
-    "ar": "*السبب:* بدونه يصعب توسع الرئة بعد الولادة: الضائقة التنفسية. مفتاح المطابقة: 4-B. <br><b>ص.19</b>"
+    "en": "*Why:* without surfactant lung expansion after birth is very difficult: respiratory distress syndrome. Her answer key: 4-B. <br><b>p.19</b>",
+    "ar": "*السبب:* بدونه يصعب توسع الرئة بعد الولادة: الضائقة التنفسية. مفتاح الإجابة: 4-B. <br><b>ص.19</b>"
    }
   },
   {
    "q": {
-    "en": "Matching - Effect of heavy smoking (surfactant)",
-    "ar": "مطابقة - تأثير التدخين الكثيف (السرفكتانت)"
+    "en": "What is the effect of heavy smoking on surfactant?",
+    "ar": "ما تأثير التدخين الكثيف على السرفكتانت؟"
    },
    "opts": {
     "en": [
@@ -1842,14 +1842,14 @@ allLectures.push({
    },
    "correct": 3,
    "hint": {
-    "en": "*Why:* heavy smoking decreases surfactant - the same fact her MCQ 17 tests. Her matching key: 5-D. <br><b>p.18</b>",
-    "ar": "*السبب:* التدخين الكثيف يقلل السرفكتانت - نفس الحقيقة في سؤال 17. مفتاح المطابقة: 5-D. <br><b>ص.18</b>"
+    "en": "*Why:* heavy smoking decreases surfactant - the same fact her MCQ 17 tests. Her answer key: 5-D. <br><b>p.18</b>",
+    "ar": "*السبب:* التدخين الكثيف يقلل السرفكتانت - نفس الحقيقة في سؤال 17. مفتاح الإجابة: 5-D. <br><b>ص.18</b>"
    }
   },
   {
    "q": {
-    "en": "Matching - Transpulmonary pressure",
-    "ar": "مطابقة - الضغط عبر الرئوي"
+    "en": "Which of the following correctly describes transpulmonary pressure?",
+    "ar": "أي مما يلي يصف الضغط عبر الرئوي وصفاً صحيحاً؟"
    },
    "opts": {
     "en": [
@@ -1869,14 +1869,14 @@ allLectures.push({
    },
    "correct": 1,
    "hint": {
-    "en": "*Why:* it is alveolar minus intrapleural. Her matching key: 1-B. <br><b>p.17</b>",
-    "ar": "*السبب:* هو الحويصلي ناقص البلوري. مفتاح المطابقة: 1-B. <br><b>ص.17</b>"
+    "en": "*Why:* it is alveolar minus intrapleural. Her answer key: 1-B. <br><b>p.17</b>",
+    "ar": "*السبب:* هو الحويصلي ناقص البلوري. مفتاح الإجابة: 1-B. <br><b>ص.17</b>"
    }
   },
   {
    "q": {
-    "en": "Matching - Intrapleural pressure",
-    "ar": "مطابقة - الضغط البلوري"
+    "en": "Which of the following correctly describes intrapleural pressure?",
+    "ar": "أي مما يلي يصف الضغط البلوري وصفاً صحيحاً؟"
    },
    "opts": {
     "en": [
@@ -1896,14 +1896,14 @@ allLectures.push({
    },
    "correct": 3,
    "hint": {
-    "en": "*Why:* it is about -5 cm H2O at the end of quiet expiration (-7.5 at the peak of inspiration). Her matching key: 2-D. <br><b>p.17</b>",
-    "ar": "*السبب:* نحو -5 سم ماء في نهاية الزفير الهادئ (-7.5 في قمة الشهيق). مفتاح المطابقة: 2-D. <br><b>ص.17</b>"
+    "en": "*Why:* it is about -5 cm H2O at the end of quiet expiration (-7.5 at the peak of inspiration). Her answer key: 2-D. <br><b>p.17</b>",
+    "ar": "*السبب:* نحو -5 سم ماء في نهاية الزفير الهادئ (-7.5 في قمة الشهيق). مفتاح الإجابة: 2-D. <br><b>ص.17</b>"
    }
   },
   {
    "q": {
-    "en": "Matching - Intra-alveolar pressure",
-    "ar": "مطابقة - الضغط داخل الحويصلات"
+    "en": "Which of the following correctly describes intra-alveolar pressure?",
+    "ar": "أي مما يلي يصف الضغط داخل الحويصلات وصفاً صحيحاً؟"
    },
    "opts": {
     "en": [
@@ -1923,14 +1923,14 @@ allLectures.push({
    },
    "correct": 4,
    "hint": {
-    "en": "*Why:* during quiet expiration it rises to about +1 cm H2O, just enough above atmospheric to push air out. Her matching key: 3-E. <br><b>p.13</b>",
-    "ar": "*السبب:* في الزفير الهادئ يرتفع إلى نحو +1 سم ماء، أعلى قليلاً من الجوي فيخرج الهواء. مفتاح المطابقة: 3-E. <br><b>ص.13</b>"
+    "en": "*Why:* during quiet expiration it rises to about +1 cm H2O, just enough above atmospheric to push air out. Her answer key: 3-E. <br><b>p.13</b>",
+    "ar": "*السبب:* في الزفير الهادئ يرتفع إلى نحو +1 سم ماء، أعلى قليلاً من الجوي فيخرج الهواء. مفتاح الإجابة: 3-E. <br><b>ص.13</b>"
    }
   },
   {
    "q": {
-    "en": "Matching - Diaphragm",
-    "ar": "مطابقة - الحجاب الحاجز"
+    "en": "Which of the following correctly describes diaphragm?",
+    "ar": "أي مما يلي يصف الحجاب الحاجز وصفاً صحيحاً؟"
    },
    "opts": {
     "en": [
@@ -1950,14 +1950,14 @@ allLectures.push({
    },
    "correct": 0,
    "hint": {
-    "en": "*Why:* the diaphragm is the main inspiratory muscle. Her matching key: 4-A. <br><b>p.11</b>",
-    "ar": "*السبب:* الحجاب هو العضلة الأساسية للشهيق. مفتاح المطابقة: 4-A. <br><b>ص.11</b>"
+    "en": "*Why:* the diaphragm is the main inspiratory muscle. Her answer key: 4-A. <br><b>p.11</b>",
+    "ar": "*السبب:* الحجاب هو العضلة الأساسية للشهيق. مفتاح الإجابة: 4-A. <br><b>ص.11</b>"
    }
   },
   {
    "q": {
-    "en": "Matching - Internal intercostal muscles",
-    "ar": "مطابقة - العضلات الوربية الداخلية"
+    "en": "Which of the following correctly describes internal intercostal muscles?",
+    "ar": "أي مما يلي يصف العضلات الوربية الداخلية وصفاً صحيحاً؟"
    },
    "opts": {
     "en": [
@@ -1977,14 +1977,14 @@ allLectures.push({
    },
    "correct": 2,
    "hint": {
-    "en": "*Why:* the internal intercostals lower the ribs in forced expiration; they are silent at rest. Her matching key: 5-C. <br><b>p.13</b>",
-    "ar": "*السبب:* الوربية الداخلية تخفض الأضلاع في الزفير القسري، ولا تعمل في الراحة. مفتاح المطابقة: 5-C. <br><b>ص.13</b>"
+    "en": "*Why:* the internal intercostals lower the ribs in forced expiration; they are silent at rest. Her answer key: 5-C. <br><b>p.13</b>",
+    "ar": "*السبب:* الوربية الداخلية تخفض الأضلاع في الزفير القسري، ولا تعمل في الراحة. مفتاح الإجابة: 5-C. <br><b>ص.13</b>"
    }
   },
   {
    "q": {
-    "en": "Matching - Diaphragm contracts",
-    "ar": "مطابقة - الحجاب ينقبض"
+    "en": "When does the diaphragm contract?",
+    "ar": "متى ينقبض الحجاب الحاجز؟"
    },
    "opts": {
     "en": [
@@ -1998,14 +1998,14 @@ allLectures.push({
    },
    "correct": 0,
    "hint": {
-    "en": "*Why:* contraction of the diaphragm is the first step of inspiration. Her matching key: 1-A. <br><b>p.11</b>",
-    "ar": "*السبب:* انقباض الحجاب أول خطوة في الشهيق. مفتاح المطابقة: 1-A. <br><b>ص.11</b>"
+    "en": "*Why:* contraction of the diaphragm is the first step of inspiration. Her answer key: 1-A. <br><b>p.11</b>",
+    "ar": "*السبب:* انقباض الحجاب أول خطوة في الشهيق. مفتاح الإجابة: 1-A. <br><b>ص.11</b>"
    }
   },
   {
    "q": {
-    "en": "Matching - Alveolar pressure is above atmospheric pressure",
-    "ar": "مطابقة - الضغط الحويصلي أعلى من الضغط الجوي"
+    "en": "When is alveolar pressure above atmospheric pressure?",
+    "ar": "متى يكون الضغط الحويصلي أعلى من الضغط الجوي؟"
    },
    "opts": {
     "en": [
@@ -2019,14 +2019,14 @@ allLectures.push({
    },
    "correct": 1,
    "hint": {
-    "en": "*Why:* the pressure must be above atmospheric for air to leave the lung, i.e. during expiration. Her matching key: 2-B. <br><b>p.13</b>",
-    "ar": "*السبب:* الضغط يجب أن يكون أعلى من الجوي ليخرج الهواء، أي في الزفير. مفتاح المطابقة: 2-B. <br><b>ص.13</b>"
+    "en": "*Why:* the pressure must be above atmospheric for air to leave the lung, i.e. during expiration. Her answer key: 2-B. <br><b>p.13</b>",
+    "ar": "*السبب:* الضغط يجب أن يكون أعلى من الجوي ليخرج الهواء، أي في الزفير. مفتاح الإجابة: 2-B. <br><b>ص.13</b>"
    }
   },
   {
    "q": {
-    "en": "Matching - Intrapleural pressure becomes more negative",
-    "ar": "مطابقة - الضغط البلوري يصبح أكثر سلبية"
+    "en": "When does intrapleural pressure become more negative?",
+    "ar": "متى يصبح الضغط البلوري أكثر سلبية؟"
    },
    "opts": {
     "en": [
@@ -2040,14 +2040,14 @@ allLectures.push({
    },
    "correct": 0,
    "hint": {
-    "en": "*Why:* it goes from -5 to -7.5 cm H2O as the chest expands during inspiration. Her matching key: 3-A. <br><b>p.11</b>",
-    "ar": "*السبب:* ينتقل من -5 إلى -7.5 سم ماء مع توسع الصدر في الشهيق. مفتاح المطابقة: 3-A. <br><b>ص.11</b>"
+    "en": "*Why:* it goes from -5 to -7.5 cm H2O as the chest expands during inspiration. Her answer key: 3-A. <br><b>p.11</b>",
+    "ar": "*السبب:* ينتقل من -5 إلى -7.5 سم ماء مع توسع الصدر في الشهيق. مفتاح الإجابة: 3-A. <br><b>ص.11</b>"
    }
   },
   {
    "q": {
-    "en": "Matching - Lungs recoil passively",
-    "ar": "مطابقة - الرئتان ترتدان سلبياً"
+    "en": "When do the lungs recoil passively?",
+    "ar": "متى ترتد الرئتان سلبياً؟"
    },
    "opts": {
     "en": [
@@ -2061,14 +2061,14 @@ allLectures.push({
    },
    "correct": 1,
    "hint": {
-    "en": "*Why:* resting expiration is passive: the inspiratory muscles relax and the elastic lung recoils. Her matching key: 4-B. <br><b>p.13</b>",
-    "ar": "*السبب:* الزفير في الراحة سلبي: عضلات الشهيق ترتخي والرئة المطاطية ترتد. مفتاح المطابقة: 4-B. <br><b>ص.13</b>"
+    "en": "*Why:* resting expiration is passive: the inspiratory muscles relax and the elastic lung recoils. Her answer key: 4-B. <br><b>p.13</b>",
+    "ar": "*السبب:* الزفير في الراحة سلبي: عضلات الشهيق ترتخي والرئة المطاطية ترتد. مفتاح الإجابة: 4-B. <br><b>ص.13</b>"
    }
   },
   {
    "q": {
-    "en": "Matching - Air flows out of the lungs",
-    "ar": "مطابقة - الهواء يسري خارج الرئتين"
+    "en": "When does air flow out of the lungs?",
+    "ar": "متى يسري الهواء خارج الرئتين؟"
    },
    "opts": {
     "en": [
@@ -2082,14 +2082,14 @@ allLectures.push({
    },
    "correct": 1,
    "hint": {
-    "en": "*Why:* outflow happens when alveolar pressure exceeds atmospheric, i.e. in expiration. Her matching key: 5-B. <br><b>p.13</b>",
-    "ar": "*السبب:* الخروج يحدث عندما يتجاوز الضغط الحويصلي الجوي، أي في الزفير. مفتاح المطابقة: 5-B. <br><b>ص.13</b>"
+    "en": "*Why:* outflow happens when alveolar pressure exceeds atmospheric, i.e. in expiration. Her answer key: 5-B. <br><b>p.13</b>",
+    "ar": "*السبب:* الخروج يحدث عندما يتجاوز الضغط الحويصلي الجوي، أي في الزفير. مفتاح الإجابة: 5-B. <br><b>ص.13</b>"
    }
   },
   {
    "q": {
-    "en": "Matching - External intercostal muscles contract",
-    "ar": "مطابقة - العضلات الوربية الخارجية تنقبض"
+    "en": "When do the external intercostal muscles contract?",
+    "ar": "متى تنقبض العضلات الوربية الخارجية؟"
    },
    "opts": {
     "en": [
@@ -2103,14 +2103,14 @@ allLectures.push({
    },
    "correct": 0,
    "hint": {
-    "en": "*Why:* the external intercostals are inspiratory muscles, working with the diaphragm. Her matching key: 6-A. <br><b>p.11</b>",
-    "ar": "*السبب:* الوربية الخارجية عضلات شهيق تعمل مع الحجاب. مفتاح المطابقة: 6-A. <br><b>ص.11</b>"
+    "en": "*Why:* the external intercostals are inspiratory muscles, working with the diaphragm. Her answer key: 6-A. <br><b>p.11</b>",
+    "ar": "*السبب:* الوربية الخارجية عضلات شهيق تعمل مع الحجاب. مفتاح الإجابة: 6-A. <br><b>ص.11</b>"
    }
   },
   {
    "q": {
-    "en": "Matching - Thoracic cavity enlarges",
-    "ar": "مطابقة - التجويف الصدري يتسع"
+    "en": "When does the thoracic cavity enlarge?",
+    "ar": "متى يتسع التجويف الصدري؟"
    },
    "opts": {
     "en": [
@@ -2124,14 +2124,14 @@ allLectures.push({
    },
    "correct": 0,
    "hint": {
-    "en": "*Why:* the chest enlarges in all diameters during inspiration, which is what lowers the alveolar pressure. Her matching key: 7-A. <br><b>p.11</b>",
-    "ar": "*السبب:* الصدر يتسع في كل أقطاره في الشهيق، وهذا ما يخفض الضغط الحويصلي. مفتاح المطابقة: 7-A. <br><b>ص.11</b>"
+    "en": "*Why:* the chest enlarges in all diameters during inspiration, which is what lowers the alveolar pressure. Her answer key: 7-A. <br><b>p.11</b>",
+    "ar": "*السبب:* الصدر يتسع في كل أقطاره في الشهيق، وهذا ما يخفض الضغط الحويصلي. مفتاح الإجابة: 7-A. <br><b>ص.11</b>"
    }
   },
   {
    "q": {
-    "en": "Matching - Diaphragm relaxes and rises",
-    "ar": "مطابقة - الحجاب يرتخي ويرتفع"
+    "en": "When does the diaphragm relax and rise?",
+    "ar": "متى يرتخي الحجاب ويرتفع؟"
    },
    "opts": {
     "en": [
@@ -2145,8 +2145,8 @@ allLectures.push({
    },
    "correct": 1,
    "hint": {
-    "en": "*Why:* relaxation of the inspiratory muscles starts expiration. Her matching key: 8-B. <br><b>p.13</b>",
-    "ar": "*السبب:* ارتخاء عضلات الشهيق يبدأ الزفير. مفتاح المطابقة: 8-B. <br><b>ص.13</b>"
+    "en": "*Why:* relaxation of the inspiratory muscles starts expiration. Her answer key: 8-B. <br><b>p.13</b>",
+    "ar": "*السبب:* ارتخاء عضلات الشهيق يبدأ الزفير. مفتاح الإجابة: 8-B. <br><b>ص.13</b>"
    }
   }
  ]

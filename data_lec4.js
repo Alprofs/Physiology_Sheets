@@ -2051,6 +2051,156 @@ allLectures.push({
     "en": "*Why:* this is her own matching key for \"Part D-4 — effect on the membrane potential (her key)\" — the correct option is the one her key gives for this item. <br><b>Her key</b> · matching part of the sheet.",
     "ar": "*السبب:* هذا مفتاح التطابق الخاص بالدكتورة لـ«الجزء د-4 — التأثير على جهد الغشاء (مفتاح الدكتورة)» — والخيار الصحيح هو ما يعطيه مفتاحها لهذا البند. <br><b>مفتاح الدكتورة</b> · جزء التطابق من الشيت."
    }
+  },
+  {
+   "q": {
+    "en": "The greater the nerve fiber diameter, the ____ the velocity of conduction.",
+    "ar": "كلما زاد قطر الليف العصبي ____ سرعة التوصيل."
+   },
+   "opts": {
+    "en": [
+     "Greater",
+     "Smaller",
+     "Unchanged",
+     "Reversed"
+    ],
+    "ar": [
+     "زادت",
+     "قلّت",
+     "لم تتغير",
+     "انعكست"
+    ]
+   },
+   "correct": 0,
+   "hint": {
+    "en": "*Why:* as the diameter increases, the velocity of conduction increases (group A are the largest and fastest). <br><b>p.7</b> · derived from the lecture.",
+    "ar": "*السبب:* كلما زاد القطر زادت سرعة التوصيل (والمجموعة A أكبر وأسرع). <br><b>p.7</b> · derived from the lecture."
+   }
+  },
+  {
+   "q": {
+    "en": "The normal value of the resting membrane potential in nerve fibers is:",
+    "ar": "القيمة الطبيعية لجهد الغشاء وقت الراحة في الألياف العصبية هي:"
+   },
+   "opts": {
+    "en": [
+     "−90 mV",
+     "−70 mV",
+     "−55 mV",
+     "+35 mV"
+    ],
+    "ar": [
+     "-90 مللي فولت",
+     "-70 مللي فولت",
+     "-55 مللي فولت",
+     "+35 مللي فولت"
+    ]
+   },
+   "correct": 0,
+   "hint": {
+    "en": "*Why:* the lecture gives -90 mV for a large nerve or skeletal muscle (-60 for smooth muscle). Her other questions use -70 mV for a neuron, so know both. <br><b>p.12</b> · derived from the lecture.",
+    "ar": "*السبب:* المحاضرة تعطي -90 للعصب الكبير أو العضلة الهيكلية (-60 للملساء)، وأسئلتها الأخرى تستخدم -70 للعصبون، فاعرف القيمتين. <br><b>p.12</b> · derived from the lecture."
+   }
+  },
+  {
+   "q": {
+    "en": "Action potential conduction in myelinated nerve fibers happens by:",
+    "ar": "توصيل جهد الفعل في الألياف المغمدة يحدث بواسطة:"
+   },
+   "opts": {
+    "en": [
+     "Saltatory conduction",
+     "Continuous conduction",
+     "Decremental conduction",
+     "Ephaptic transmission"
+    ],
+    "ar": [
+     "التوصيل القافز",
+     "التوصيل المستمر",
+     "التوصيل المتناقص",
+     "النقل التلامسي"
+    ]
+   },
+   "correct": 0,
+   "hint": {
+    "en": "*Why:* in myelinated fibres the impulse jumps from one node of Ranvier to the next (saltare = to jump), which is faster and saves energy. <br><b>p.21</b> · derived from the lecture.",
+    "ar": "*السبب:* في الألياف المغمدة تقفز النبضة من عقدة رانفييه للأخرى، وهذا أسرع ويوفر الطاقة. <br><b>p.21</b> · derived from the lecture."
+   }
+  },
+  {
+   "q": {
+    "en": "The period during which no stimulus of any strength can produce an action potential is called the:",
+    "ar": "الفترة التي لا ينتج فيها أي مؤثر جهد فعل تسمى:"
+   },
+   "opts": {
+    "en": [
+     "Absolute refractory period",
+     "Relative refractory period",
+     "Latent period",
+     "Resting period"
+    ],
+    "ar": [
+     "الفترة الحرارية المطلقة",
+     "الفترة الحرارية النسبية",
+     "الفترة الكامنة",
+     "فترة الراحة"
+    ]
+   },
+   "correct": 0,
+   "hint": {
+    "en": "*Why:* in the absolute period excitability is zero and no stimulus works; in the relative period a strong stimulus can. <br><b>p.23-24</b> · derived from the lecture.",
+    "ar": "*السبب:* في المطلقة الاستثارة صفر ولا يعمل أي مؤثر، وفي النسبية يعمل المؤثر القوي. <br><b>p.23-24</b> · derived from the lecture."
+   }
+  },
+  {
+   "q": {
+    "en": "One characteristic of the action potential is that it follows the ____ law.",
+    "ar": "من خصائص جهد الفعل أنه يتبع قانون ____."
+   },
+   "opts": {
+    "en": [
+     "All-or-none",
+     "Graded-response",
+     "Summation",
+     "Bowditch"
+    ],
+    "ar": [
+     "الكل أو لا شيء",
+     "الاستجابة المتدرجة",
+     "التجميع",
+     "بوديتش"
+    ]
+   },
+   "correct": 0,
+   "hint": {
+    "en": "*Why:* if the membrane does not reach threshold, no action potential occurs, and all action potentials are the same. <br><b>p.19</b> · derived from the lecture.",
+    "ar": "*السبب:* إذا لم يصل الغشاء للعتبة لا يحدث جهد فعل، وكل جهود الفعل متساوية. <br><b>p.19</b> · derived from the lecture."
+   }
+  },
+  {
+   "q": {
+    "en": "Nerve fiber excitability is decreased by:",
+    "ar": "استثارة الليف العصبي تقل بواسطة:"
+   },
+   "opts": {
+    "en": [
+     "High extracellular Ca²⁺ concentration",
+     "Low extracellular Ca²⁺ concentration",
+     "Increased Na⁺ permeability",
+     "Warming the fiber"
+    ],
+    "ar": [
+     "ارتفاع تركيز الكالسيوم خارج الخلية",
+     "نقص تركيز الكالسيوم خارج الخلية",
+     "زيادة نفاذية الصوديوم",
+     "تسخين الليف"
+    ]
+   },
+   "correct": 0,
+   "hint": {
+    "en": "*Why:* high extracellular Ca²⁺ decreases Na⁺ permeability and so decreases excitability; low Ca²⁺ increases it. <br><b>p.24</b> · derived from the lecture.",
+    "ar": "*السبب:* ارتفاع الكالسيوم خارج الخلية يقلل نفاذية الصوديوم فتقل الاستثارة، ونقصه يزيدها. <br><b>p.24</b> · derived from the lecture."
+   }
   }
  ]
 });

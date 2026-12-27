@@ -19,6 +19,29 @@ let currentPartIndex = -1;
 let gatedMode = false;
 let gatedPart = -1;
 let gatedQuizActive = false;
+let currentQuizLecId = null;
+
+function progKey(lecId) { return 'phys_sheets_prog_' + lecId; }
+function loadProgress(lecId) {
+    try {
+        const raw = localStorage.getItem(progKey(lecId));
+        if (raw) { const o = JSON.parse(raw); if (o && o.answers) return o; }
+    } catch (e) { }
+    return { idx: 0, answers: {} };
+}
+function saveProgress() {
+    if (!currentQuizLecId) return;
+    const answers = {};
+    currentRoundQuestions.forEach(function (q, i) { if (q.userAnswerIndex !== null) answers[i] = q.userAnswerIndex; });
+    try { localStorage.setItem(progKey(currentQuizLecId), JSON.stringify({ idx: currentIndex, answers: answers })); } catch (e) { }
+}
+function clearProgress(lecId) {
+    try { localStorage.removeItem(progKey(lecId)); } catch (e) { }
+}
+function answeredCount(lecId) {
+    const p = loadProgress(lecId);
+    return Object.keys(p.answers || {}).length;
+}
 
 const uiStrings = {
     ar: {
@@ -39,6 +62,7 @@ const uiStrings = {
         yearReviewBtn: "مراجعة امتحان السنة اللي فاتت",
         yearReviewSub: "الأسئلة المقالية اللي جت السنة اللي فاتت، محاضرة بمحاضرة",
         noSheetShort: "لا يوجد شيت لهذه المحاضرة",
+        resetProgress: "مسح التقدم المحفوظ",
         sheetQBt: "أسئلة شيت الدكتورة",
         sheetMatchBt: "تطابق شيت الدكتورة",
         sheetAnswerKey: "الإجابة",
@@ -101,6 +125,7 @@ const uiStrings = {
         yearReviewBtn: "Last year's exam review",
         yearReviewSub: "The essay questions that came last year, lecture by lecture",
         noSheetShort: "No sheet for this lecture",
+        resetProgress: "Clear saved progress",
         sheetQBt: "Sheet questions",
         sheetMatchBt: "Sheet matching",
         sheetAnswerKey: "Answers",
@@ -318,9 +343,20 @@ function renderMenu() {
     grid.appendChild(createModeCard(S.revBtn, `${currentLecData.revision.length} ${S.partsUnit}`, REV_ICON, 'duo-card-green', `openRevision('${currentLecData.id}')`));
     const totalQs = (currentLecData.quiz ? currentLecData.quiz.length : 0) + (currentLecData.sheetQuiz ? currentLecData.sheetQuiz.length : 0);
     if (totalQs) {
-        grid.appendChild(createModeCard(S.solveBtn, `${totalQs} ${S.qUnitMany}`, SOLVE_ICON, 'duo-card-orange', `startSheetQuiz('${currentLecData.id}')`));
+        const doneN = answeredCount(currentLecData.id);
+        const subQ = doneN ? `${doneN} / ${totalQs} ${S.qUnitMany}` : `${totalQs} ${S.qUnitMany}`;
+        grid.appendChild(createModeCard(S.solveBtn, subQ, SOLVE_ICON, 'duo-card-orange', `startSheetQuiz('${currentLecData.id}')`));
     } else {
         grid.appendChild(createModeCard(S.solveBtn, S.noSheetShort, SOLVE_ICON, 'duo-card-blue', `openRevision('${currentLecData.id}')`));
+    }
+    if (answeredCount(currentLecData.id) > 0) {
+        const resetBtn = document.createElement('button');
+        resetBtn.type = 'button';
+        resetBtn.className = 'duo-btn duo-btn-secondary';
+        resetBtn.style.marginTop = '14px';
+        resetBtn.innerText = S.resetProgress;
+        resetBtn.onclick = function () { clearProgress(currentLecData.id); renderMenu(); };
+        grid.appendChild(resetBtn);
     }
 }
 
@@ -470,49 +506,20 @@ function renderRevision() {
     const S = uiStrings[currentLang];
     document.getElementById('rev-title').innerText = `${S.pathTitle} - ${lec.title[currentLang]}`;
     const board = document.getElementById('revision-board');
-    const state = loadPath(lec.id);
-    const total = lec.revision.length;
-    const done = state.passed.length;
-    const unlocked = pathUnlockedCount(lec, state);
-    const pct = total ? Math.round((done / total) * 100) : 0;
-
-    let html = `
-        <div class="path-progress-card">
-            <div class="path-progress-top">
-                <span>${S.pathProgressPrefix} ${done} ${S.pathProgressMid} ${total}</span>
-                <span class="path-progress-pct">${pct}%</span>
-            </div>
-            <div class="path-bar-outer"><div class="path-bar-inner" style="width: ${pct}%"></div></div>
-        </div>`;
-
-    lec.revision.forEach((node, idx) => {
-        const qn = partQuestions(lec, idx).length;
-        const isDone = state.passed.indexOf(idx) !== -1;
-        const isOpen = true;
-        const color = isDone ? '#58CC02' : (isOpen ? '#1CB0F6' : '#CFCFCF');
-        const cls = isDone ? 'path-card done' : (isOpen ? 'path-card open' : 'path-card locked');
-        const icon = isDone ? '\u2713' : (isOpen ? '\u25B6' : '\uD83D\uDD12');
-        const sub = qn ? `${qn} ${S.qUnitMany}` : '';
-        html += `
-            <button type="button" class="${cls}" style="--pc: ${color};" ${isOpen ? `onclick="openPart(${idx})"` : 'disabled'}>
-                <span class="path-num" style="background: ${color};">${icon}</span>
-                <span class="path-text">
-                    <span class="path-title">${node.title[currentLang]}</span>
-                    <span class="path-sub">${S.partLabelPrefix} ${idx + 1} \u00b7 ${sub}</span>
-                </span>
-                ${isOpen ? '<span class="path-arrow">\u203a</span>' : ''}
-            </button>`;
+    let body = '';
+    (lec.revision || []).forEach(function (node) {
+        body += partBranchesHTML(node, '#1CB0F6');
     });
-
+    let html = '<div class="rev-section-card" style="border-color:#1CB0F6; box-shadow:0 4px 0 #1CB0F6;">'
+        + '<div class="rev-section-title" style="background:#1CB0F6;">' + S.revTitle + '</div>'
+        + '<div class="rev-section-body">' + body + '</div></div>';
     if (lec.terms && lec.terms.length) {
         const rows = lec.terms.map(function(t){ return '<tr><td class="term-en">' + t.en + '</td><td class="term-ar">' + t.ar + '</td></tr>'; }).join('');
-        html += '<div class="rev-section-card" style="border-color:#1CB0F6; box-shadow:0 4px 0 #1CB0F6; margin-top:14px;">'
-            + '<div class="rev-section-title" style="background:#1CB0F6;">' + S.termsTitle + '</div>'
+        html += '<div class="rev-section-card" style="border-color:#58CC02; box-shadow:0 4px 0 #58CC02; margin-top:14px;">'
+            + '<div class="rev-section-title" style="background:#58CC02;">' + S.termsTitle + '</div>'
             + '<div class="rev-section-body"><table class="terms-table"><thead><tr><th>' + (currentLang === 'ar' ? 'المصطلح' : 'English term') + '</th><th>' + (currentLang === 'ar' ? 'المعنى' : 'Arabic') + '</th></tr></thead><tbody>' + rows + '</tbody></table></div></div>';
     }
     board.innerHTML = html;
-    const openCard = board.querySelector('.path-card.open');
-    if (openCard) openCard.scrollIntoView({ block: 'nearest' });
 }
 
 function openPart(idx, pushHistory = true) {
@@ -589,6 +596,7 @@ function renderQuestionsMenu() {
 function startSheetQuiz(lecId, pushHistory = true) {
     currentLecData = allLectures.find(l => l.id === lecId);
     if (!currentLecData || !currentLecData.sheetQuiz) return;
+    currentQuizLecId = lecId;
     runQuiz(currentLecData.sheetQuiz, pushHistory);
 }
 
@@ -654,8 +662,15 @@ function runQuiz(questions, pushHistory = true, gated = false) {
     gatedMode = gated;
     quizSource = questions;
     currentRound = 1;
-    activeQuestionSet = shuffleArray(quizSource);
+    activeQuestionSet = quizSource.slice();
     prepareRound(activeQuestionSet);
+    if (currentQuizLecId && !gated) {
+        const saved = loadProgress(currentQuizLecId);
+        currentRoundQuestions.forEach(function (q, i) {
+            if (saved.answers && saved.answers[i] !== undefined) q.userAnswerIndex = saved.answers[i];
+        });
+        if (typeof saved.idx === 'number' && saved.idx >= 0 && saved.idx < currentRoundQuestions.length) currentIndex = saved.idx;
+    }
     navigateToScreen('quiz-screen', pushHistory);
     updateSolvingUI();
     loadQuestion();
@@ -757,7 +772,7 @@ function prepareRound(questionsArray) {
         let clonedQ = JSON.parse(JSON.stringify(q));
         const numOptions = clonedQ.opts && clonedQ.opts.en ? clonedQ.opts.en.length : 0;
         const baseIndices = Array.from({ length: numOptions }, (_, i) => i);
-        clonedQ.shuffledIndices = shuffleArray(baseIndices);
+        clonedQ.shuffledIndices = baseIndices.slice();
         clonedQ.userAnswerIndex = null;
         return clonedQ;
     });
@@ -823,12 +838,14 @@ function loadQuestion() {
 
 function selectOption(selectedBtn, originalIdx, qData) {
     qData.userAnswerIndex = originalIdx;
+    saveProgress();
     loadQuestion();
 }
 
 function goPrev() {
     if (currentIndex > 0) {
         currentIndex--;
+        saveProgress();
         loadQuestion();
     }
 }
@@ -836,6 +853,7 @@ function goPrev() {
 function goNext() {
     if (currentIndex < currentRoundQuestions.length - 1) {
         currentIndex++;
+        saveProgress();
         loadQuestion();
     } else {
         evaluateRoundEnd();

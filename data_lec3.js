@@ -2494,7 +2494,7 @@ allLectures.push({
    },
    "correct": 0,
    "hint": {
-    "en": "*Why:* this is her own matching key for \"Part D-1 — terms (her key)\" — the correct option is the one her key gives for this item. <br><b>Her key</b> · matching part of the sheet.",
+    "en": "*Why:* this is her own key for \"Part D-1 — terms (her key)\" — the correct option is the one her key gives for this item. <br><b>Her key</b> · from her answer key.",
     "ar": "*السبب:* هذا مفتاح التطابق الخاص بالدكتورة لـ«الجزء د-1 — المصطلحات (مفتاح الدكتورة)» — والخيار الصحيح هو ما يعطيه مفتاحها لهذا البند. <br><b>مفتاح الدكتورة</b> · جزء التطابق من الشيت."
    }
   },
@@ -2531,7 +2531,7 @@ allLectures.push({
    },
    "correct": 5,
    "hint": {
-    "en": "*Why:* this is her own matching key for \"Part D-1 — terms (her key)\" — the correct option is the one her key gives for this item. <br><b>Her key</b> · matching part of the sheet.",
+    "en": "*Why:* this is her own key for \"Part D-1 — terms (her key)\" — the correct option is the one her key gives for this item. <br><b>Her key</b> · from her answer key.",
     "ar": "*السبب:* هذا مفتاح التطابق الخاص بالدكتورة لـ«الجزء د-1 — المصطلحات (مفتاح الدكتورة)» — والخيار الصحيح هو ما يعطيه مفتاحها لهذا البند. <br><b>مفتاح الدكتورة</b> · جزء التطابق من الشيت."
    }
   },
@@ -2568,7 +2568,7 @@ allLectures.push({
    },
    "correct": 3,
    "hint": {
-    "en": "*Why:* this is her own matching key for \"Part D-1 — terms (her key)\" — the correct option is the one her key gives for this item. <br><b>Her key</b> · matching part of the sheet.",
+    "en": "*Why:* this is her own key for \"Part D-1 — terms (her key)\" — the correct option is the one her key gives for this item. <br><b>Her key</b> · from her answer key.",
     "ar": "*السبب:* هذا مفتاح التطابق الخاص بالدكتورة لـ«الجزء د-1 — المصطلحات (مفتاح الدكتورة)» — والخيار الصحيح هو ما يعطيه مفتاحها لهذا البند. <br><b>مفتاح الدكتورة</b> · جزء التطابق من الشيت."
    }
   },
@@ -2605,7 +2605,7 @@ allLectures.push({
    },
    "correct": 9,
    "hint": {
-    "en": "*Why:* this is her own matching key for \"Part D-1 — terms (her key)\" — the correct option is the one her key gives for this item. <br><b>Her key</b> · matching part of the sheet.",
+    "en": "*Why:* this is her own key for \"Part D-1 — terms (her key)\" — the correct option is the one her key gives for this item. <br><b>Her key</b> · from her answer key.",
     "ar": "*السبب:* هذا مفتاح التطابق الخاص بالدكتورة لـ«الجزء د-1 — المصطلحات (مفتاح الدكتورة)» — والخيار الصحيح هو ما يعطيه مفتاحها لهذا البند. <br><b>مفتاح الدكتورة</b> · جزء التطابق من الشيت."
    }
   },
@@ -2642,7 +2642,7 @@ allLectures.push({
    },
    "correct": 1,
    "hint": {
-    "en": "*Why:* this is her own matching key for \"Part D-1 — terms (her key)\" — the correct option is the one her key gives for this item. <br><b>Her key</b> · matching part of the sheet.",
+    "en": "*Why:* this is her own key for \"Part D-1 — terms (her key)\" — the correct option is the one her key gives for this item. <br><b>Her key</b> · from her answer key.",
     "ar": "*السبب:* هذا مفتاح التطابق الخاص بالدكتورة لـ«الجزء د-1 — المصطلحات (مفتاح الدكتورة)» — والخيار الصحيح هو ما يعطيه مفتاحها لهذا البند. <br><b>مفتاح الدكتورة</b> · جزء التطابق من الشيت."
    }
   },
@@ -2679,7 +2679,7 @@ allLectures.push({
    },
    "correct": 4,
    "hint": {
-    "en": "*Why:* this is her own matching key for \"Part D-1 — terms (her key)\" — the correct option is the one her key gives for this item. <br><b>Her key</b> · matching part of the sheet.",
+    "en": "*Why:* this is her own key for \"Part D-1 — terms (her key)\" — the correct option is the one her key gives for this item. <br><b>Her key</b> · from her answer key.",
     "ar": "*السبب:* هذا مفتاح التطابق الخاص بالدكتورة لـ«الجزء د-1 — المصطلحات (مفتاح الدكتورة)» — والخيار الصحيح هو ما يعطيه مفتاحها لهذا البند. <br><b>مفتاح الدكتورة</b> · جزء التطابق من الشيت."
    }
   },
@@ -2716,7 +2716,7 @@ allLectures.push({
    },
    "correct": 6,
    "hint": {
-    "en": "*Why:* this is her own matching key for \"Part D-1 — terms (her key)\" — the correct option is the one her key gives for this item. <br><b>Her key</b> · matching part of the sheet.",
+    "en": "*Why:* this is her own key for \"Part D-1 — terms (her key)\" — the correct option is the one her key gives for this item. <br><b>Her key</b> · from her answer key.",
     "ar": "*السبب:* هذا مفتاح التطابق الخاص بالدكتورة لـ«الجزء د-1 — المصطلحات (مفتاح الدكتورة)» — والخيار الصحيح هو ما يعطيه مفتاحها لهذا البند. <br><b>مفتاح الدكتورة</b> · جزء التطابق من الشيت."
    }
   },
@@ -2753,7 +2753,7 @@ allLectures.push({
    },
    "correct": 8,
    "hint": {
-    "en": "*Why:* this is her own matching key for \"Part D-1 — terms (her key)\" — the correct option is the one her key gives for this item. <br><b>Her key</b> · matching part of the sheet.",
+    "en": "*Why:* this is her own key for \"Part D-1 — terms (her key)\" — the correct option is the one her key gives for this item. <br><b>Her key</b> · from her answer key.",
     "ar": "*السبب:* هذا مفتاح التطابق الخاص بالدكتورة لـ«الجزء د-1 — المصطلحات (مفتاح الدكتورة)» — والخيار الصحيح هو ما يعطيه مفتاحها لهذا البند. <br><b>مفتاح الدكتورة</b> · جزء التطابق من الشيت."
    }
   },
@@ -2784,7 +2784,7 @@ allLectures.push({
    },
    "correct": 3,
    "hint": {
-    "en": "*Why:* this is her own matching key for \"Part D-2 — blood cells (her key)\" — the correct option is the one her key gives for this item. <br><b>Her key</b> · matching part of the sheet.",
+    "en": "*Why:* this is her own key for \"Part D-2 — blood cells (her key)\" — the correct option is the one her key gives for this item. <br><b>Her key</b> · from her answer key.",
     "ar": "*السبب:* هذا مفتاح التطابق الخاص بالدكتورة لـ«الجزء د-2 — خلايا الدم (مفتاح الدكتورة)» — والخيار الصحيح هو ما يعطيه مفتاحها لهذا البند. <br><b>مفتاح الدكتورة</b> · جزء التطابق من الشيت."
    }
   },
@@ -2815,7 +2815,7 @@ allLectures.push({
    },
    "correct": 6,
    "hint": {
-    "en": "*Why:* this is her own matching key for \"Part D-2 — blood cells (her key)\" — the correct option is the one her key gives for this item. <br><b>Her key</b> · matching part of the sheet.",
+    "en": "*Why:* this is her own key for \"Part D-2 — blood cells (her key)\" — the correct option is the one her key gives for this item. <br><b>Her key</b> · from her answer key.",
     "ar": "*السبب:* هذا مفتاح التطابق الخاص بالدكتورة لـ«الجزء د-2 — خلايا الدم (مفتاح الدكتورة)» — والخيار الصحيح هو ما يعطيه مفتاحها لهذا البند. <br><b>مفتاح الدكتورة</b> · جزء التطابق من الشيت."
    }
   },
@@ -2846,7 +2846,7 @@ allLectures.push({
    },
    "correct": 4,
    "hint": {
-    "en": "*Why:* this is her own matching key for \"Part D-2 — blood cells (her key)\" — the correct option is the one her key gives for this item. <br><b>Her key</b> · matching part of the sheet.",
+    "en": "*Why:* this is her own key for \"Part D-2 — blood cells (her key)\" — the correct option is the one her key gives for this item. <br><b>Her key</b> · from her answer key.",
     "ar": "*السبب:* هذا مفتاح التطابق الخاص بالدكتورة لـ«الجزء د-2 — خلايا الدم (مفتاح الدكتورة)» — والخيار الصحيح هو ما يعطيه مفتاحها لهذا البند. <br><b>مفتاح الدكتورة</b> · جزء التطابق من الشيت."
    }
   },
@@ -2877,7 +2877,7 @@ allLectures.push({
    },
    "correct": 0,
    "hint": {
-    "en": "*Why:* this is her own matching key for \"Part D-2 — blood cells (her key)\" — the correct option is the one her key gives for this item. <br><b>Her key</b> · matching part of the sheet.",
+    "en": "*Why:* this is her own key for \"Part D-2 — blood cells (her key)\" — the correct option is the one her key gives for this item. <br><b>Her key</b> · from her answer key.",
     "ar": "*السبب:* هذا مفتاح التطابق الخاص بالدكتورة لـ«الجزء د-2 — خلايا الدم (مفتاح الدكتورة)» — والخيار الصحيح هو ما يعطيه مفتاحها لهذا البند. <br><b>مفتاح الدكتورة</b> · جزء التطابق من الشيت."
    }
   },
@@ -2908,7 +2908,7 @@ allLectures.push({
    },
    "correct": 2,
    "hint": {
-    "en": "*Why:* this is her own matching key for \"Part D-2 — blood cells (her key)\" — the correct option is the one her key gives for this item. <br><b>Her key</b> · matching part of the sheet.",
+    "en": "*Why:* this is her own key for \"Part D-2 — blood cells (her key)\" — the correct option is the one her key gives for this item. <br><b>Her key</b> · from her answer key.",
     "ar": "*السبب:* هذا مفتاح التطابق الخاص بالدكتورة لـ«الجزء د-2 — خلايا الدم (مفتاح الدكتورة)» — والخيار الصحيح هو ما يعطيه مفتاحها لهذا البند. <br><b>مفتاح الدكتورة</b> · جزء التطابق من الشيت."
    }
   },
@@ -2939,7 +2939,7 @@ allLectures.push({
    },
    "correct": 5,
    "hint": {
-    "en": "*Why:* this is her own matching key for \"Part D-2 — blood cells (her key)\" — the correct option is the one her key gives for this item. <br><b>Her key</b> · matching part of the sheet.",
+    "en": "*Why:* this is her own key for \"Part D-2 — blood cells (her key)\" — the correct option is the one her key gives for this item. <br><b>Her key</b> · from her answer key.",
     "ar": "*السبب:* هذا مفتاح التطابق الخاص بالدكتورة لـ«الجزء د-2 — خلايا الدم (مفتاح الدكتورة)» — والخيار الصحيح هو ما يعطيه مفتاحها لهذا البند. <br><b>مفتاح الدكتورة</b> · جزء التطابق من الشيت."
    }
   },
@@ -2970,7 +2970,7 @@ allLectures.push({
    },
    "correct": 1,
    "hint": {
-    "en": "*Why:* this is her own matching key for \"Part D-2 — blood cells (her key)\" — the correct option is the one her key gives for this item. <br><b>Her key</b> · matching part of the sheet.",
+    "en": "*Why:* this is her own key for \"Part D-2 — blood cells (her key)\" — the correct option is the one her key gives for this item. <br><b>Her key</b> · from her answer key.",
     "ar": "*السبب:* هذا مفتاح التطابق الخاص بالدكتورة لـ«الجزء د-2 — خلايا الدم (مفتاح الدكتورة)» — والخيار الصحيح هو ما يعطيه مفتاحها لهذا البند. <br><b>مفتاح الدكتورة</b> · جزء التطابق من الشيت."
    }
   },
@@ -3003,7 +3003,7 @@ allLectures.push({
    },
    "correct": 3,
    "hint": {
-    "en": "*Why:* this is her own matching key for \"Part D-3 — plasma proteins (her key)\" — the correct option is the one her key gives for this item. <br><b>Her key</b> · matching part of the sheet.",
+    "en": "*Why:* this is her own key for \"Part D-3 — plasma proteins (her key)\" — the correct option is the one her key gives for this item. <br><b>Her key</b> · from her answer key.",
     "ar": "*السبب:* هذا مفتاح التطابق الخاص بالدكتورة لـ«الجزء د-3 — بروتينات البلازما (مفتاح الدكتورة)» — والخيار الصحيح هو ما يعطيه مفتاحها لهذا البند. <br><b>مفتاح الدكتورة</b> · جزء التطابق من الشيت."
    }
   },
@@ -3036,7 +3036,7 @@ allLectures.push({
    },
    "correct": 7,
    "hint": {
-    "en": "*Why:* this is her own matching key for \"Part D-3 — plasma proteins (her key)\" — the correct option is the one her key gives for this item. <br><b>Her key</b> · matching part of the sheet.",
+    "en": "*Why:* this is her own key for \"Part D-3 — plasma proteins (her key)\" — the correct option is the one her key gives for this item. <br><b>Her key</b> · from her answer key.",
     "ar": "*السبب:* هذا مفتاح التطابق الخاص بالدكتورة لـ«الجزء د-3 — بروتينات البلازما (مفتاح الدكتورة)» — والخيار الصحيح هو ما يعطيه مفتاحها لهذا البند. <br><b>مفتاح الدكتورة</b> · جزء التطابق من الشيت."
    }
   },
@@ -3069,7 +3069,7 @@ allLectures.push({
    },
    "correct": 5,
    "hint": {
-    "en": "*Why:* this is her own matching key for \"Part D-3 — plasma proteins (her key)\" — the correct option is the one her key gives for this item. <br><b>Her key</b> · matching part of the sheet.",
+    "en": "*Why:* this is her own key for \"Part D-3 — plasma proteins (her key)\" — the correct option is the one her key gives for this item. <br><b>Her key</b> · from her answer key.",
     "ar": "*السبب:* هذا مفتاح التطابق الخاص بالدكتورة لـ«الجزء د-3 — بروتينات البلازما (مفتاح الدكتورة)» — والخيار الصحيح هو ما يعطيه مفتاحها لهذا البند. <br><b>مفتاح الدكتورة</b> · جزء التطابق من الشيت."
    }
   },
@@ -3102,7 +3102,7 @@ allLectures.push({
    },
    "correct": 0,
    "hint": {
-    "en": "*Why:* this is her own matching key for \"Part D-3 — plasma proteins (her key)\" — the correct option is the one her key gives for this item. <br><b>Her key</b> · matching part of the sheet.",
+    "en": "*Why:* this is her own key for \"Part D-3 — plasma proteins (her key)\" — the correct option is the one her key gives for this item. <br><b>Her key</b> · from her answer key.",
     "ar": "*السبب:* هذا مفتاح التطابق الخاص بالدكتورة لـ«الجزء د-3 — بروتينات البلازما (مفتاح الدكتورة)» — والخيار الصحيح هو ما يعطيه مفتاحها لهذا البند. <br><b>مفتاح الدكتورة</b> · جزء التطابق من الشيت."
    }
   },
@@ -3135,7 +3135,7 @@ allLectures.push({
    },
    "correct": 6,
    "hint": {
-    "en": "*Why:* this is her own matching key for \"Part D-3 — plasma proteins (her key)\" — the correct option is the one her key gives for this item. <br><b>Her key</b> · matching part of the sheet.",
+    "en": "*Why:* this is her own key for \"Part D-3 — plasma proteins (her key)\" — the correct option is the one her key gives for this item. <br><b>Her key</b> · from her answer key.",
     "ar": "*السبب:* هذا مفتاح التطابق الخاص بالدكتورة لـ«الجزء د-3 — بروتينات البلازما (مفتاح الدكتورة)» — والخيار الصحيح هو ما يعطيه مفتاحها لهذا البند. <br><b>مفتاح الدكتورة</b> · جزء التطابق من الشيت."
    }
   },
@@ -3168,7 +3168,7 @@ allLectures.push({
    },
    "correct": 2,
    "hint": {
-    "en": "*Why:* this is her own matching key for \"Part D-3 — plasma proteins (her key)\" — the correct option is the one her key gives for this item. <br><b>Her key</b> · matching part of the sheet.",
+    "en": "*Why:* this is her own key for \"Part D-3 — plasma proteins (her key)\" — the correct option is the one her key gives for this item. <br><b>Her key</b> · from her answer key.",
     "ar": "*السبب:* هذا مفتاح التطابق الخاص بالدكتورة لـ«الجزء د-3 — بروتينات البلازما (مفتاح الدكتورة)» — والخيار الصحيح هو ما يعطيه مفتاحها لهذا البند. <br><b>مفتاح الدكتورة</b> · جزء التطابق من الشيت."
    }
   },
@@ -3201,7 +3201,7 @@ allLectures.push({
    },
    "correct": 1,
    "hint": {
-    "en": "*Why:* this is her own matching key for \"Part D-3 — plasma proteins (her key)\" — the correct option is the one her key gives for this item. <br><b>Her key</b> · matching part of the sheet.",
+    "en": "*Why:* this is her own key for \"Part D-3 — plasma proteins (her key)\" — the correct option is the one her key gives for this item. <br><b>Her key</b> · from her answer key.",
     "ar": "*السبب:* هذا مفتاح التطابق الخاص بالدكتورة لـ«الجزء د-3 — بروتينات البلازما (مفتاح الدكتورة)» — والخيار الصحيح هو ما يعطيه مفتاحها لهذا البند. <br><b>مفتاح الدكتورة</b> · جزء التطابق من الشيت."
    }
   },
@@ -3234,7 +3234,7 @@ allLectures.push({
    },
    "correct": 4,
    "hint": {
-    "en": "*Why:* this is her own matching key for \"Part D-3 — plasma proteins (her key)\" — the correct option is the one her key gives for this item. <br><b>Her key</b> · matching part of the sheet.",
+    "en": "*Why:* this is her own key for \"Part D-3 — plasma proteins (her key)\" — the correct option is the one her key gives for this item. <br><b>Her key</b> · from her answer key.",
     "ar": "*السبب:* هذا مفتاح التطابق الخاص بالدكتورة لـ«الجزء د-3 — بروتينات البلازما (مفتاح الدكتورة)» — والخيار الصحيح هو ما يعطيه مفتاحها لهذا البند. <br><b>مفتاح الدكتورة</b> · جزء التطابق من الشيت."
    }
   },
@@ -3257,7 +3257,7 @@ allLectures.push({
    },
    "correct": 0,
    "hint": {
-    "en": "*Why:* this is her own matching key for \"Part D-4 — stages of hemostasis (her key)\" — the correct option is the one her key gives for this item. <br><b>Her key</b> · matching part of the sheet.",
+    "en": "*Why:* this is her own key for \"Part D-4 — stages of hemostasis (her key)\" — the correct option is the one her key gives for this item. <br><b>Her key</b> · from her answer key.",
     "ar": "*السبب:* هذا مفتاح التطابق الخاص بالدكتورة لـ«الجزء د-4 — مراحل الإرقاء (مفتاح الدكتورة)» — والخيار الصحيح هو ما يعطيه مفتاحها لهذا البند. <br><b>مفتاح الدكتورة</b> · جزء التطابق من الشيت."
    }
   },
@@ -3280,7 +3280,7 @@ allLectures.push({
    },
    "correct": 1,
    "hint": {
-    "en": "*Why:* this is her own matching key for \"Part D-4 — stages of hemostasis (her key)\" — the correct option is the one her key gives for this item. <br><b>Her key</b> · matching part of the sheet.",
+    "en": "*Why:* this is her own key for \"Part D-4 — stages of hemostasis (her key)\" — the correct option is the one her key gives for this item. <br><b>Her key</b> · from her answer key.",
     "ar": "*السبب:* هذا مفتاح التطابق الخاص بالدكتورة لـ«الجزء د-4 — مراحل الإرقاء (مفتاح الدكتورة)» — والخيار الصحيح هو ما يعطيه مفتاحها لهذا البند. <br><b>مفتاح الدكتورة</b> · جزء التطابق من الشيت."
    }
   },
@@ -3303,7 +3303,7 @@ allLectures.push({
    },
    "correct": 2,
    "hint": {
-    "en": "*Why:* this is her own matching key for \"Part D-4 — stages of hemostasis (her key)\" — the correct option is the one her key gives for this item. <br><b>Her key</b> · matching part of the sheet.",
+    "en": "*Why:* this is her own key for \"Part D-4 — stages of hemostasis (her key)\" — the correct option is the one her key gives for this item. <br><b>Her key</b> · from her answer key.",
     "ar": "*السبب:* هذا مفتاح التطابق الخاص بالدكتورة لـ«الجزء د-4 — مراحل الإرقاء (مفتاح الدكتورة)» — والخيار الصحيح هو ما يعطيه مفتاحها لهذا البند. <br><b>مفتاح الدكتورة</b> · جزء التطابق من الشيت."
    }
   },
@@ -3326,7 +3326,7 @@ allLectures.push({
    },
    "correct": 2,
    "hint": {
-    "en": "*Why:* this is her own matching key for \"Part D-4 — stages of hemostasis (her key)\" — the correct option is the one her key gives for this item. <br><b>Her key</b> · matching part of the sheet.",
+    "en": "*Why:* this is her own key for \"Part D-4 — stages of hemostasis (her key)\" — the correct option is the one her key gives for this item. <br><b>Her key</b> · from her answer key.",
     "ar": "*السبب:* هذا مفتاح التطابق الخاص بالدكتورة لـ«الجزء د-4 — مراحل الإرقاء (مفتاح الدكتورة)» — والخيار الصحيح هو ما يعطيه مفتاحها لهذا البند. <br><b>مفتاح الدكتورة</b> · جزء التطابق من الشيت."
    }
   },
@@ -3349,7 +3349,7 @@ allLectures.push({
    },
    "correct": 1,
    "hint": {
-    "en": "*Why:* this is her own matching key for \"Part D-4 — stages of hemostasis (her key)\" — the correct option is the one her key gives for this item. <br><b>Her key</b> · matching part of the sheet.",
+    "en": "*Why:* this is her own key for \"Part D-4 — stages of hemostasis (her key)\" — the correct option is the one her key gives for this item. <br><b>Her key</b> · from her answer key.",
     "ar": "*السبب:* هذا مفتاح التطابق الخاص بالدكتورة لـ«الجزء د-4 — مراحل الإرقاء (مفتاح الدكتورة)» — والخيار الصحيح هو ما يعطيه مفتاحها لهذا البند. <br><b>مفتاح الدكتورة</b> · جزء التطابق من الشيت."
    }
   },
@@ -3372,7 +3372,7 @@ allLectures.push({
    },
    "correct": 0,
    "hint": {
-    "en": "*Why:* this is her own matching key for \"Part D-4 — stages of hemostasis (her key)\" — the correct option is the one her key gives for this item. <br><b>Her key</b> · matching part of the sheet.",
+    "en": "*Why:* this is her own key for \"Part D-4 — stages of hemostasis (her key)\" — the correct option is the one her key gives for this item. <br><b>Her key</b> · from her answer key.",
     "ar": "*السبب:* هذا مفتاح التطابق الخاص بالدكتورة لـ«الجزء د-4 — مراحل الإرقاء (مفتاح الدكتورة)» — والخيار الصحيح هو ما يعطيه مفتاحها لهذا البند. <br><b>مفتاح الدكتورة</b> · جزء التطابق من الشيت."
    }
   },
@@ -3395,7 +3395,7 @@ allLectures.push({
    },
    "correct": 2,
    "hint": {
-    "en": "*Why:* this is her own matching key for \"Part D-4 — stages of hemostasis (her key)\" — the correct option is the one her key gives for this item. <br><b>Her key</b> · matching part of the sheet.",
+    "en": "*Why:* this is her own key for \"Part D-4 — stages of hemostasis (her key)\" — the correct option is the one her key gives for this item. <br><b>Her key</b> · from her answer key.",
     "ar": "*السبب:* هذا مفتاح التطابق الخاص بالدكتورة لـ«الجزء د-4 — مراحل الإرقاء (مفتاح الدكتورة)» — والخيار الصحيح هو ما يعطيه مفتاحها لهذا البند. <br><b>مفتاح الدكتورة</b> · جزء التطابق من الشيت."
    }
   },
@@ -3420,7 +3420,7 @@ allLectures.push({
    },
    "correct": 0,
    "hint": {
-    "en": "*Why:* this is her own matching key for \"Part D-5 — blood groups (her key)\" — the correct option is the one her key gives for this item. <br><b>Her key</b> · matching part of the sheet.",
+    "en": "*Why:* this is her own key for \"Part D-5 — blood groups (her key)\" — the correct option is the one her key gives for this item. <br><b>Her key</b> · from her answer key.",
     "ar": "*السبب:* هذا مفتاح التطابق الخاص بالدكتورة لـ«الجزء د-5 — فصائل الدم (مفتاح الدكتورة)» — والخيار الصحيح هو ما يعطيه مفتاحها لهذا البند. <br><b>مفتاح الدكتورة</b> · جزء التطابق من الشيت."
    }
   },
@@ -3445,7 +3445,7 @@ allLectures.push({
    },
    "correct": 1,
    "hint": {
-    "en": "*Why:* this is her own matching key for \"Part D-5 — blood groups (her key)\" — the correct option is the one her key gives for this item. <br><b>Her key</b> · matching part of the sheet.",
+    "en": "*Why:* this is her own key for \"Part D-5 — blood groups (her key)\" — the correct option is the one her key gives for this item. <br><b>Her key</b> · from her answer key.",
     "ar": "*السبب:* هذا مفتاح التطابق الخاص بالدكتورة لـ«الجزء د-5 — فصائل الدم (مفتاح الدكتورة)» — والخيار الصحيح هو ما يعطيه مفتاحها لهذا البند. <br><b>مفتاح الدكتورة</b> · جزء التطابق من الشيت."
    }
   },
@@ -3470,7 +3470,7 @@ allLectures.push({
    },
    "correct": 2,
    "hint": {
-    "en": "*Why:* this is her own matching key for \"Part D-5 — blood groups (her key)\" — the correct option is the one her key gives for this item. <br><b>Her key</b> · matching part of the sheet.",
+    "en": "*Why:* this is her own key for \"Part D-5 — blood groups (her key)\" — the correct option is the one her key gives for this item. <br><b>Her key</b> · from her answer key.",
     "ar": "*السبب:* هذا مفتاح التطابق الخاص بالدكتورة لـ«الجزء د-5 — فصائل الدم (مفتاح الدكتورة)» — والخيار الصحيح هو ما يعطيه مفتاحها لهذا البند. <br><b>مفتاح الدكتورة</b> · جزء التطابق من الشيت."
    }
   },
@@ -3495,7 +3495,7 @@ allLectures.push({
    },
    "correct": 3,
    "hint": {
-    "en": "*Why:* this is her own matching key for \"Part D-5 — blood groups (her key)\" — the correct option is the one her key gives for this item. <br><b>Her key</b> · matching part of the sheet.",
+    "en": "*Why:* this is her own key for \"Part D-5 — blood groups (her key)\" — the correct option is the one her key gives for this item. <br><b>Her key</b> · from her answer key.",
     "ar": "*السبب:* هذا مفتاح التطابق الخاص بالدكتورة لـ«الجزء د-5 — فصائل الدم (مفتاح الدكتورة)» — والخيار الصحيح هو ما يعطيه مفتاحها لهذا البند. <br><b>مفتاح الدكتورة</b> · جزء التطابق من الشيت."
    }
   },
@@ -3520,7 +3520,7 @@ allLectures.push({
    },
    "correct": 2,
    "hint": {
-    "en": "*Why:* this is her own matching key for \"Part D-5 — blood groups (her key)\" — the correct option is the one her key gives for this item. <br><b>Her key</b> · matching part of the sheet.",
+    "en": "*Why:* this is her own key for \"Part D-5 — blood groups (her key)\" — the correct option is the one her key gives for this item. <br><b>Her key</b> · from her answer key.",
     "ar": "*السبب:* هذا مفتاح التطابق الخاص بالدكتورة لـ«الجزء د-5 — فصائل الدم (مفتاح الدكتورة)» — والخيار الصحيح هو ما يعطيه مفتاحها لهذا البند. <br><b>مفتاح الدكتورة</b> · جزء التطابق من الشيت."
    }
   },
@@ -3545,7 +3545,7 @@ allLectures.push({
    },
    "correct": 0,
    "hint": {
-    "en": "*Why:* this is her own matching key for \"Part D-5 — blood groups (her key)\" — the correct option is the one her key gives for this item. <br><b>Her key</b> · matching part of the sheet.",
+    "en": "*Why:* this is her own key for \"Part D-5 — blood groups (her key)\" — the correct option is the one her key gives for this item. <br><b>Her key</b> · from her answer key.",
     "ar": "*السبب:* هذا مفتاح التطابق الخاص بالدكتورة لـ«الجزء د-5 — فصائل الدم (مفتاح الدكتورة)» — والخيار الصحيح هو ما يعطيه مفتاحها لهذا البند. <br><b>مفتاح الدكتورة</b> · جزء التطابق من الشيت."
    }
   },
@@ -3570,7 +3570,7 @@ allLectures.push({
    },
    "correct": 3,
    "hint": {
-    "en": "*Why:* this is her own matching key for \"Part D-5 — blood groups (her key)\" — the correct option is the one her key gives for this item. <br><b>Her key</b> · matching part of the sheet.",
+    "en": "*Why:* this is her own key for \"Part D-5 — blood groups (her key)\" — the correct option is the one her key gives for this item. <br><b>Her key</b> · from her answer key.",
     "ar": "*السبب:* هذا مفتاح التطابق الخاص بالدكتورة لـ«الجزء د-5 — فصائل الدم (مفتاح الدكتورة)» — والخيار الصحيح هو ما يعطيه مفتاحها لهذا البند. <br><b>مفتاح الدكتورة</b> · جزء التطابق من الشيت."
    }
   },

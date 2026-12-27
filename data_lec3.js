@@ -3573,6 +3573,131 @@ allLectures.push({
     "en": "*Why:* this is her own matching key for \"Part D-5 — blood groups (her key)\" — the correct option is the one her key gives for this item. <br><b>Her key</b> · matching part of the sheet.",
     "ar": "*السبب:* هذا مفتاح التطابق الخاص بالدكتورة لـ«الجزء د-5 — فصائل الدم (مفتاح الدكتورة)» — والخيار الصحيح هو ما يعطيه مفتاحها لهذا البند. <br><b>مفتاح الدكتورة</b> · جزء التطابق من الشيت."
    }
+  },
+  {
+   "q": {
+    "en": "The plasma protein that plays an important role in defense is:",
+    "ar": "بروتين البلازما الذي له دور مهم في الدفاع هو:"
+   },
+   "opts": {
+    "en": [
+     "Albumin",
+     "Fibrinogen",
+     "Gamma globulin",
+     "Prothrombin"
+    ],
+    "ar": [
+     "الألبومين",
+     "الفبرينوجين",
+     "الجاما جلوبيولين",
+     "البروثرومبين"
+    ]
+   },
+   "correct": 2,
+   "hint": {
+    "en": "*Why:* gamma globulins act as antibodies; albumin is osmotic, fibrinogen and prothrombin are for clotting. <br><b>p.8</b> · derived from the lecture.",
+    "ar": "*السبب:* الجاما جلوبيولين تعمل كأجسام مضادة، والألبومين للضغط الأسموزي والفبرينوجين والبروثرومبين للتجلط. <br><b>p.8</b> · derived from the lecture."
+   }
+  },
+  {
+   "q": {
+    "en": "The functions of blood are:",
+    "ar": "وظائف الدم هي:"
+   },
+   "opts": {
+    "en": [
+     "Transport, homeostasis, hemostasis and defense",
+     "Transport of gases only",
+     "Defense only",
+     "Coagulation only"
+    ],
+    "ar": [
+     "النقل والاتزان والإرقاء والدفاع",
+     "نقل الغازات فقط",
+     "الدفاع فقط",
+     "التجلط فقط"
+    ]
+   },
+   "correct": 0,
+   "hint": {
+    "en": "*Why:* the lecture lists four: transport, homeostasis (temperature and pH), hemostasis and defence. <br><b>p.6</b> · derived from the lecture.",
+    "ar": "*السبب:* المحاضرة تذكر أربع وظائف: النقل والاتزان (الحرارة والحموضة) والإرقاء والدفاع. <br><b>p.6</b> · derived from the lecture."
+   }
+  },
+  {
+   "q": {
+    "en": "The function of hemoglobin is:",
+    "ar": "وظيفة الهيموجلوبين هي:"
+   },
+   "opts": {
+    "en": [
+     "Carrying O₂ and CO₂ and acting as a buffer",
+     "Producing antibodies",
+     "Clotting the blood",
+     "Digesting bacteria"
+    ],
+    "ar": [
+     "حمل الأكسجين وثاني أكسيد الكربون والفعل المنظم",
+     "إنتاج الأجسام المضادة",
+     "تجلط الدم",
+     "هضم البكتيريا"
+    ]
+   },
+   "correct": 0,
+   "hint": {
+    "en": "*Why:* hemoglobin carries O₂ and CO₂ and has buffer action; carbonic anhydrase handles about 70% of CO₂ transport. <br><b>p.13</b> · derived from the lecture.",
+    "ar": "*السبب:* الهيموجلوبين يحمل الأكسجين وثاني أكسيد الكربون وله فعل منظم، والكربونيك أنهيدريز ينقل نحو 70% من ثاني أكسيد الكربون. <br><b>p.13</b> · derived from the lecture."
+   }
+  },
+  {
+   "q": {
+    "en": "The most powerful factor that stimulates erythropoiesis is:",
+    "ar": "أقوى عامل يحفز تكوين كريات الدم الحمراء هو:"
+   },
+   "opts": {
+    "en": [
+     "Hypoxia",
+     "Thyroxine",
+     "Testosterone",
+     "Vitamin B12"
+    ],
+    "ar": [
+     "نقص الأكسجين",
+     "الثيروكسين",
+     "التستوستيرون",
+     "فيتامين B12"
+    ]
+   },
+   "correct": 0,
+   "hint": {
+    "en": "*Why:* hypoxia is the most potent factor; thyroxine and testosterone are non-specific hormones and B12 is a maturation factor. <br><b>p.15-16</b> · derived from the lecture.",
+    "ar": "*السبب:* نقص الأكسجين أقوى عامل، والثيروكسين والتستوستيرون هرمونات غير محددة وB12 عامل نضج. <br><b>p.15-16</b> · derived from the lecture."
+   }
+  },
+  {
+   "q": {
+    "en": "The fluid part of blood is:",
+    "ar": "الجزء السائل من الدم هو:"
+   },
+   "opts": {
+    "en": [
+     "Plasma",
+     "Serum",
+     "Lymph",
+     "Tissue fluid"
+    ],
+    "ar": [
+     "البلازما",
+     "المصل",
+     "اللمف",
+     "سائل الأنسجة"
+    ]
+   },
+   "correct": 0,
+   "hint": {
+    "en": "*Why:* plasma is the fluid part, 55-60% of blood volume. <br><b>p.7</b> · derived from the lecture.",
+    "ar": "*السبب:* البلازما هي الجزء السائل وتمثل 55-60% من حجم الدم. <br><b>p.7</b> · derived from the lecture."
+   }
   }
  ]
 });

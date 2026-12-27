@@ -688,8 +688,8 @@ allLectures.push({
       "ar": "اذكر العوامل المؤثرة على تكوين كريات الدم الحمراء."
      },
      "content": {
-      "en": "1) <b>Hypoxia</b> - the most potent: kidney releases renal erythropoietic factor and liver releases alpha globulin; together they form erythropoietin which stimulates red marrow (p.15). <br>2) <b>Hormones:</b> specific erythropoietin; non-specific thyroxine and testosterone. <br>3) <b>Healthy organs:</b> kidney (renal erythropoietic factor), liver (globin, stores iron/copper/B12, alpha globulin), bone marrow (the factory). <br>4) <b>Food factors:</b> protein for globin, iron for heme, copper and cobalt (cobalt stimulates Hb synthesis and erythropoietin, 4% of B12), vitamin B12 and folic acid for DNA synthesis (p.16).",
-      "ar": "1) <b>نقص الأكسجين</b> - أقوى عامل: الكلية تفرز العامل الكلوي والكبد ألفا جلوبيولين ويتحدان لتكوين الإريثروبويتين الذي يحفز النخاع الأحمر (ص.15). <br>2) <b>الهرمونات:</b> الإريثروبويتين، وغير محدد الثيروكسين والتستوستيرون. <br>3) <b>أعضاء سليمة:</b> الكلى والكبد (الجلوبين ومخزون الحديد والنحاس وB12) ونخاع العظم. <br>4) <b>الغذاء:</b> بروتين للجلوبين، حديد للهيم، نحاس وكوبالت، وفيتامين B12 والفوليك لتكوين DNA (ص.16)."
+      "en": "<ol><li><b>Hypoxia</b> - the most potent: kidney releases renal erythropoietic factor and liver releases alpha globulin; together they form erythropoietin which stimulates red marrow (p.15). </li><li><b>Hormones:</b> specific erythropoietin; non-specific thyroxine and testosterone. </li><li><b>Healthy organs:</b> kidney (renal erythropoietic factor), liver (globin, stores iron/copper/B12, alpha globulin), bone marrow (the factory). </li><li><b>Food factors:</b> protein for globin, iron for heme, copper and cobalt (cobalt stimulates Hb synthesis and erythropoietin, 4% of B12), vitamin B12 and folic acid for DNA synthesis (p.16).</li></ol>",
+      "ar": "<ol><li><b>نقص الأكسجين</b> - أقوى عامل: الكلية تفرز العامل الكلوي والكبد ألفا جلوبيولين ويتحدان لتكوين الإريثروبويتين الذي يحفز النخاع الأحمر (ص.15). </li><li><b>الهرمونات:</b> الإريثروبويتين، وغير محدد الثيروكسين والتستوستيرون. </li><li><b>أعضاء سليمة:</b> الكلى والكبد (الجلوبين ومخزون الحديد والنحاس وB12) ونخاع العظم. </li><li><b>الغذاء:</b> بروتين للجلوبين، حديد للهيم، نحاس وكوبالت، وفيتامين B12 والفوليك لتكوين DNA (ص.16).</li></ol>"
      }
     },
     {
@@ -721,8 +721,8 @@ allLectures.push({
       "ar": "الجزء ب — أكمل: بروتين البلازما المهم في الدفاع هو ____؛ وظيفة الدم هي ____؛ وظيفة الهيموجلوبين هي ____؛ أقوى عامل يحفز تكوين الكريات هو ____؛ الجزء السائل من الدم هو ____."
      },
      "content": {
-      "en": "1) *Gamma globulin* (acts as antibodies, p.8). <br>2) Transport, homeostasis, hemostasis and defence (p.6). <br>3) Carrying O₂ and CO₂ and buffer action (p.13). <br>4) *Hypoxia* (p.15). <br>5) *Plasma* (p.7).",
-      "ar": "1) *الجاما جلوبيولين* (أجسام مضادة، ص.8). <br>2) النقل والاتزان والإرقاء والدفاع (ص.6). <br>3) حمل الأكسجين وثاني أكسيد الكربون والفعل المنظم (ص.13). <br>4) *نقص الأكسجين* (ص.15). <br>5) *البلازما* (ص.7)."
+      "en": "<ol><li>*Gamma globulin* (acts as antibodies, p.8). </li><li>Transport, homeostasis, hemostasis and defence (p.6). </li><li>Carrying O₂ and CO₂ and buffer action (p.13). </li><li>*Hypoxia* (p.15). </li><li>*Plasma* (p.7).</li></ol>",
+      "ar": "<ol><li>*الجاما جلوبيولين* (أجسام مضادة، ص.8). </li><li>النقل والاتزان والإرقاء والدفاع (ص.6). </li><li>حمل الأكسجين وثاني أكسيد الكربون والفعل المنظم (ص.13). </li><li>*نقص الأكسجين* (ص.15). </li><li>*البلازما* (ص.7).</li></ol>"
      }
     }
    ]

@@ -1336,7 +1336,7 @@ allLectures.push({
   },
   {
    "q": {
-    "en": "Match (Conducting system): SA node",
+    "en": "Which of the following correctly describes SA node (Conducting system)?",
     "ar": "طابق (Conducting system): العقدة الجيبية"
    },
    "opts": {
@@ -1355,13 +1355,13 @@ allLectures.push({
    },
    "correct": 2,
    "hint": {
-    "en": "*Why:* her own matching key for this group gives C for this item. <br><b>Her key</b> · matching part of the sheet.",
+    "en": "*Why:* her own key for this group gives C for this item. <br><b>Her key</b> · from her answer key.",
     "ar": "*السبب:* مفتاح التطابق الخاص بالدكتورة لهذه المجموعة يعطي C لهذا البند. <br><b>مفتاح الدكتورة</b> · جزء التطابق من الشيت."
    }
   },
   {
    "q": {
-    "en": "Match (Conducting system): AV node",
+    "en": "Which of the following correctly describes AV node (Conducting system)?",
     "ar": "طابق (Conducting system): العقدة الأذينية البطينية"
    },
    "opts": {
@@ -1380,13 +1380,13 @@ allLectures.push({
    },
    "correct": 0,
    "hint": {
-    "en": "*Why:* her own matching key for this group gives A for this item. <br><b>Her key</b> · matching part of the sheet.",
+    "en": "*Why:* her own key for this group gives A for this item. <br><b>Her key</b> · from her answer key.",
     "ar": "*السبب:* مفتاح التطابق الخاص بالدكتورة لهذه المجموعة يعطي A لهذا البند. <br><b>مفتاح الدكتورة</b> · جزء التطابق من الشيت."
    }
   },
   {
    "q": {
-    "en": "Match (Conducting system): Bundle of His",
+    "en": "Which of the following correctly describes bundle of His (Conducting system)?",
     "ar": "طابق (Conducting system): حزمة هيس"
    },
    "opts": {
@@ -1405,13 +1405,13 @@ allLectures.push({
    },
    "correct": 3,
    "hint": {
-    "en": "*Why:* her own matching key for this group gives D for this item. <br><b>Her key</b> · matching part of the sheet.",
+    "en": "*Why:* her own key for this group gives D for this item. <br><b>Her key</b> · from her answer key.",
     "ar": "*السبب:* مفتاح التطابق الخاص بالدكتورة لهذه المجموعة يعطي D لهذا البند. <br><b>مفتاح الدكتورة</b> · جزء التطابق من الشيت."
    }
   },
   {
    "q": {
-    "en": "Match (Conducting system): Purkinje fibers",
+    "en": "Which of the following correctly describes purkinje fibers (Conducting system)?",
     "ar": "طابق (Conducting system): ألياف بركنجي"
    },
    "opts": {
@@ -1430,13 +1430,13 @@ allLectures.push({
    },
    "correct": 1,
    "hint": {
-    "en": "*Why:* her own matching key for this group gives B for this item. <br><b>Her key</b> · matching part of the sheet.",
+    "en": "*Why:* her own key for this group gives B for this item. <br><b>Her key</b> · from her answer key.",
     "ar": "*السبب:* مفتاح التطابق الخاص بالدكتورة لهذه المجموعة يعطي B لهذا البند. <br><b>مفتاح الدكتورة</b> · جزء التطابق من الشيت."
    }
   },
   {
    "q": {
-    "en": "Match (Phases of the ventricular action potential): Phase 0",
+    "en": "Which of the following correctly describes phase 0 (Phases of the ventricular action potential)?",
     "ar": "طابق (Phases of the ventricular action potential): الطور 0"
    },
    "opts": {
@@ -1457,13 +1457,13 @@ allLectures.push({
    },
    "correct": 3,
    "hint": {
-    "en": "*Why:* her own matching key for this group gives D for this item. <br><b>Her key</b> · matching part of the sheet.",
+    "en": "*Why:* her own key for this group gives D for this item. <br><b>Her key</b> · from her answer key.",
     "ar": "*السبب:* مفتاح التطابق الخاص بالدكتورة لهذه المجموعة يعطي D لهذا البند. <br><b>مفتاح الدكتورة</b> · جزء التطابق من الشيت."
    }
   },
   {
    "q": {
-    "en": "Match (Phases of the ventricular action potential): Phase 1",
+    "en": "Which of the following correctly describes phase 1 (Phases of the ventricular action potential)?",
     "ar": "طابق (Phases of the ventricular action potential): الطور 1"
    },
    "opts": {
@@ -1484,13 +1484,13 @@ allLectures.push({
    },
    "correct": 4,
    "hint": {
-    "en": "*Why:* her own matching key for this group gives E for this item. <br><b>Her key</b> · matching part of the sheet.",
+    "en": "*Why:* her own key for this group gives E for this item. <br><b>Her key</b> · from her answer key.",
     "ar": "*السبب:* مفتاح التطابق الخاص بالدكتورة لهذه المجموعة يعطي E لهذا البند. <br><b>مفتاح الدكتورة</b> · جزء التطابق من الشيت."
    }
   },
   {
    "q": {
-    "en": "Match (Phases of the ventricular action potential): Phase 2",
+    "en": "Which of the following correctly describes phase 2 (Phases of the ventricular action potential)?",
     "ar": "طابق (Phases of the ventricular action potential): الطور 2"
    },
    "opts": {
@@ -1511,13 +1511,13 @@ allLectures.push({
    },
    "correct": 0,
    "hint": {
-    "en": "*Why:* her own matching key for this group gives A for this item. <br><b>Her key</b> · matching part of the sheet.",
+    "en": "*Why:* her own key for this group gives A for this item. <br><b>Her key</b> · from her answer key.",
     "ar": "*السبب:* مفتاح التطابق الخاص بالدكتورة لهذه المجموعة يعطي A لهذا البند. <br><b>مفتاح الدكتورة</b> · جزء التطابق من الشيت."
    }
   },
   {
    "q": {
-    "en": "Match (Phases of the ventricular action potential): Phase 3",
+    "en": "Which of the following correctly describes phase 3 (Phases of the ventricular action potential)?",
     "ar": "طابق (Phases of the ventricular action potential): الطور 3"
    },
    "opts": {
@@ -1538,13 +1538,13 @@ allLectures.push({
    },
    "correct": 1,
    "hint": {
-    "en": "*Why:* her own matching key for this group gives B for this item. <br><b>Her key</b> · matching part of the sheet.",
+    "en": "*Why:* her own key for this group gives B for this item. <br><b>Her key</b> · from her answer key.",
     "ar": "*السبب:* مفتاح التطابق الخاص بالدكتورة لهذه المجموعة يعطي B لهذا البند. <br><b>مفتاح الدكتورة</b> · جزء التطابق من الشيت."
    }
   },
   {
    "q": {
-    "en": "Match (Phases of the ventricular action potential): Phase 4",
+    "en": "Which of the following correctly describes phase 4 (Phases of the ventricular action potential)?",
     "ar": "طابق (Phases of the ventricular action potential): الطور 4"
    },
    "opts": {
@@ -1565,13 +1565,13 @@ allLectures.push({
    },
    "correct": 2,
    "hint": {
-    "en": "*Why:* her own matching key for this group gives C for this item. <br><b>Her key</b> · matching part of the sheet.",
+    "en": "*Why:* her own key for this group gives C for this item. <br><b>Her key</b> · from her answer key.",
     "ar": "*السبب:* مفتاح التطابق الخاص بالدكتورة لهذه المجموعة يعطي C لهذا البند. <br><b>مفتاح الدكتورة</b> · جزء التطابق من الشيت."
    }
   },
   {
    "q": {
-    "en": "Match (Ionic currents): Fast Na+ influx",
+    "en": "Which of the following correctly describes fast Na+ influx (Ionic currents)?",
     "ar": "طابق (Ionic currents): دخول صوديوم سريع"
    },
    "opts": {
@@ -1590,13 +1590,13 @@ allLectures.push({
    },
    "correct": 1,
    "hint": {
-    "en": "*Why:* her own matching key for this group gives B for this item. <br><b>Her key</b> · matching part of the sheet.",
+    "en": "*Why:* her own key for this group gives B for this item. <br><b>Her key</b> · from her answer key.",
     "ar": "*السبب:* مفتاح التطابق الخاص بالدكتورة لهذه المجموعة يعطي B لهذا البند. <br><b>مفتاح الدكتورة</b> · جزء التطابق من الشيت."
    }
   },
   {
    "q": {
-    "en": "Match (Ionic currents): Ca2+ influx",
+    "en": "Which of the following correctly describes Ca2+ influx (Ionic currents)?",
     "ar": "طابق (Ionic currents): دخول كالسيوم"
    },
    "opts": {
@@ -1615,13 +1615,13 @@ allLectures.push({
    },
    "correct": 2,
    "hint": {
-    "en": "*Why:* her own matching key for this group gives C for this item. <br><b>Her key</b> · matching part of the sheet.",
+    "en": "*Why:* her own key for this group gives C for this item. <br><b>Her key</b> · from her answer key.",
     "ar": "*السبب:* مفتاح التطابق الخاص بالدكتورة لهذه المجموعة يعطي C لهذا البند. <br><b>مفتاح الدكتورة</b> · جزء التطابق من الشيت."
    }
   },
   {
    "q": {
-    "en": "Match (Ionic currents): K+ efflux",
+    "en": "Which of the following correctly describes k+ efflux (Ionic currents)?",
     "ar": "طابق (Ionic currents): خروج بوتاسيوم"
    },
    "opts": {
@@ -1640,13 +1640,13 @@ allLectures.push({
    },
    "correct": 0,
    "hint": {
-    "en": "*Why:* her own matching key for this group gives A for this item. <br><b>Her key</b> · matching part of the sheet.",
+    "en": "*Why:* her own key for this group gives A for this item. <br><b>Her key</b> · from her answer key.",
     "ar": "*السبب:* مفتاح التطابق الخاص بالدكتورة لهذه المجموعة يعطي A لهذا البند. <br><b>مفتاح الدكتورة</b> · جزء التطابق من الشيت."
    }
   },
   {
    "q": {
-    "en": "Match (Ionic currents): Slow Na+ influx",
+    "en": "Which of the following correctly describes slow Na+ influx (Ionic currents)?",
     "ar": "طابق (Ionic currents): دخول صوديوم بطيء"
    },
    "opts": {
@@ -1665,13 +1665,13 @@ allLectures.push({
    },
    "correct": 3,
    "hint": {
-    "en": "*Why:* her own matching key for this group gives D for this item. <br><b>Her key</b> · matching part of the sheet.",
+    "en": "*Why:* her own key for this group gives D for this item. <br><b>Her key</b> · from her answer key.",
     "ar": "*السبب:* مفتاح التطابق الخاص بالدكتورة لهذه المجموعة يعطي D لهذا البند. <br><b>مفتاح الدكتورة</b> · جزء التطابق من الشيت."
    }
   },
   {
    "q": {
-    "en": "Match (Reflex receptors): Baroreceptors",
+    "en": "Which of the following correctly describes baroreceptors (Reflex receptors)?",
     "ar": "طابق (Reflex receptors): مستقبلات الضغط"
    },
    "opts": {
@@ -1690,13 +1690,13 @@ allLectures.push({
    },
    "correct": 3,
    "hint": {
-    "en": "*Why:* her own matching key for this group gives D for this item. <br><b>Her key</b> · matching part of the sheet.",
+    "en": "*Why:* her own key for this group gives D for this item. <br><b>Her key</b> · from her answer key.",
     "ar": "*السبب:* مفتاح التطابق الخاص بالدكتورة لهذه المجموعة يعطي D لهذا البند. <br><b>مفتاح الدكتورة</b> · جزء التطابق من الشيت."
    }
   },
   {
    "q": {
-    "en": "Match (Reflex receptors): Carotid sinus afferent fibers",
+    "en": "Which of the following correctly describes carotid sinus afferent fibers (Reflex receptors)?",
     "ar": "طابق (Reflex receptors): ألياف الجيب السباتي"
    },
    "opts": {
@@ -1715,13 +1715,13 @@ allLectures.push({
    },
    "correct": 0,
    "hint": {
-    "en": "*Why:* her own matching key for this group gives A for this item. <br><b>Her key</b> · matching part of the sheet.",
+    "en": "*Why:* her own key for this group gives A for this item. <br><b>Her key</b> · from her answer key.",
     "ar": "*السبب:* مفتاح التطابق الخاص بالدكتورة لهذه المجموعة يعطي A لهذا البند. <br><b>مفتاح الدكتورة</b> · جزء التطابق من الشيت."
    }
   },
   {
    "q": {
-    "en": "Match (Reflex receptors): Aortic arch afferent fibers",
+    "en": "Which of the following correctly describes aortic arch afferent fibers (Reflex receptors)?",
     "ar": "طابق (Reflex receptors): ألياف القوس الأبهري"
    },
    "opts": {
@@ -1740,13 +1740,13 @@ allLectures.push({
    },
    "correct": 2,
    "hint": {
-    "en": "*Why:* her own matching key for this group gives C for this item. <br><b>Her key</b> · matching part of the sheet.",
+    "en": "*Why:* her own key for this group gives C for this item. <br><b>Her key</b> · from her answer key.",
     "ar": "*السبب:* مفتاح التطابق الخاص بالدكتورة لهذه المجموعة يعطي C لهذا البند. <br><b>مفتاح الدكتورة</b> · جزء التطابق من الشيت."
    }
   },
   {
    "q": {
-    "en": "Match (Reflex receptors): Chemoreceptors",
+    "en": "Which of the following correctly describes chemoreceptors (Reflex receptors)?",
     "ar": "طابق (Reflex receptors): المستقبلات الكيميائية"
    },
    "opts": {
@@ -1765,13 +1765,13 @@ allLectures.push({
    },
    "correct": 1,
    "hint": {
-    "en": "*Why:* her own matching key for this group gives B for this item. <br><b>Her key</b> · matching part of the sheet.",
+    "en": "*Why:* her own key for this group gives B for this item. <br><b>Her key</b> · from her answer key.",
     "ar": "*السبب:* مفتاح التطابق الخاص بالدكتورة لهذه المجموعة يعطي B لهذا البند. <br><b>مفتاح الدكتورة</b> · جزء التطابق من الشيت."
    }
   },
   {
    "q": {
-    "en": "Match (Rise or fall in carotid sinus pressure): Bradycardia",
+    "en": "Which of the following correctly describes bradycardia (Rise or fall in carotid sinus pressure)?",
     "ar": "طابق (Rise or fall in carotid sinus pressure): بطء القلب"
    },
    "opts": {
@@ -1786,13 +1786,13 @@ allLectures.push({
    },
    "correct": 0,
    "hint": {
-    "en": "*Why:* her own matching key for this group gives A for this item. <br><b>Her key</b> · matching part of the sheet.",
+    "en": "*Why:* her own key for this group gives A for this item. <br><b>Her key</b> · from her answer key.",
     "ar": "*السبب:* مفتاح التطابق الخاص بالدكتورة لهذه المجموعة يعطي A لهذا البند. <br><b>مفتاح الدكتورة</b> · جزء التطابق من الشيت."
    }
   },
   {
    "q": {
-    "en": "Match (Rise or fall in carotid sinus pressure): Increased sympathetic tone",
+    "en": "Which of the following correctly describes increased sympathetic tone (Rise or fall in carotid sinus pressure)?",
     "ar": "طابق (Rise or fall in carotid sinus pressure): زيادة النغمة السمبثاوية"
    },
    "opts": {
@@ -1807,13 +1807,13 @@ allLectures.push({
    },
    "correct": 1,
    "hint": {
-    "en": "*Why:* her own matching key for this group gives B for this item. <br><b>Her key</b> · matching part of the sheet.",
+    "en": "*Why:* her own key for this group gives B for this item. <br><b>Her key</b> · from her answer key.",
     "ar": "*السبب:* مفتاح التطابق الخاص بالدكتورة لهذه المجموعة يعطي B لهذا البند. <br><b>مفتاح الدكتورة</b> · جزء التطابق من الشيت."
    }
   },
   {
    "q": {
-    "en": "Match (Rise or fall in carotid sinus pressure): Venoconstriction",
+    "en": "Which of the following correctly describes venoconstriction (Rise or fall in carotid sinus pressure)?",
     "ar": "طابق (Rise or fall in carotid sinus pressure): تضيق الأوردة"
    },
    "opts": {
@@ -1828,13 +1828,13 @@ allLectures.push({
    },
    "correct": 1,
    "hint": {
-    "en": "*Why:* her own matching key for this group gives B for this item. <br><b>Her key</b> · matching part of the sheet.",
+    "en": "*Why:* her own key for this group gives B for this item. <br><b>Her key</b> · from her answer key.",
     "ar": "*السبب:* مفتاح التطابق الخاص بالدكتورة لهذه المجموعة يعطي B لهذا البند. <br><b>مفتاح الدكتورة</b> · جزء التطابق من الشيت."
    }
   },
   {
    "q": {
-    "en": "Match (Rise or fall in carotid sinus pressure): Vasodilation",
+    "en": "Which of the following correctly describes vasodilation (Rise or fall in carotid sinus pressure)?",
     "ar": "طابق (Rise or fall in carotid sinus pressure): توسع الأوعية"
    },
    "opts": {
@@ -1849,13 +1849,13 @@ allLectures.push({
    },
    "correct": 0,
    "hint": {
-    "en": "*Why:* her own matching key for this group gives A for this item. <br><b>Her key</b> · matching part of the sheet.",
+    "en": "*Why:* her own key for this group gives A for this item. <br><b>Her key</b> · from her answer key.",
     "ar": "*السبب:* مفتاح التطابق الخاص بالدكتورة لهذه المجموعة يعطي A لهذا البند. <br><b>مفتاح الدكتورة</b> · جزء التطابق من الشيت."
    }
   },
   {
    "q": {
-    "en": "Match (Rise or fall in carotid sinus pressure): Increased contractility",
+    "en": "Which of the following correctly describes increased contractility (Rise or fall in carotid sinus pressure)?",
     "ar": "طابق (Rise or fall in carotid sinus pressure): زيادة الانقباضية"
    },
    "opts": {
@@ -1870,13 +1870,13 @@ allLectures.push({
    },
    "correct": 1,
    "hint": {
-    "en": "*Why:* her own matching key for this group gives B for this item. <br><b>Her key</b> · matching part of the sheet.",
+    "en": "*Why:* her own key for this group gives B for this item. <br><b>Her key</b> · from her answer key.",
     "ar": "*السبب:* مفتاح التطابق الخاص بالدكتورة لهذه المجموعة يعطي B لهذا البند. <br><b>مفتاح الدكتورة</b> · جزء التطابق من الشيت."
    }
   },
   {
    "q": {
-    "en": "Match (Rise or fall in carotid sinus pressure): Increased vagal tone",
+    "en": "Which of the following correctly describes increased vagal tone (Rise or fall in carotid sinus pressure)?",
     "ar": "طابق (Rise or fall in carotid sinus pressure): زيادة نغمة المبهم"
    },
    "opts": {
@@ -1891,13 +1891,13 @@ allLectures.push({
    },
    "correct": 0,
    "hint": {
-    "en": "*Why:* her own matching key for this group gives A for this item. <br><b>Her key</b> · matching part of the sheet.",
+    "en": "*Why:* her own key for this group gives A for this item. <br><b>Her key</b> · from her answer key.",
     "ar": "*السبب:* مفتاح التطابق الخاص بالدكتورة لهذه المجموعة يعطي A لهذا البند. <br><b>مفتاح الدكتورة</b> · جزء التطابق من الشيت."
    }
   },
   {
    "q": {
-    "en": "Match (Rise or fall in carotid sinus pressure): Tachycardia",
+    "en": "Which of the following correctly describes tachycardia (Rise or fall in carotid sinus pressure)?",
     "ar": "طابق (Rise or fall in carotid sinus pressure): تسارع القلب"
    },
    "opts": {
@@ -1912,13 +1912,13 @@ allLectures.push({
    },
    "correct": 1,
    "hint": {
-    "en": "*Why:* her own matching key for this group gives B for this item. <br><b>Her key</b> · matching part of the sheet.",
+    "en": "*Why:* her own key for this group gives B for this item. <br><b>Her key</b> · from her answer key.",
     "ar": "*السبب:* مفتاح التطابق الخاص بالدكتورة لهذه المجموعة يعطي B لهذا البند. <br><b>مفتاح الدكتورة</b> · جزء التطابق من الشيت."
    }
   },
   {
    "q": {
-    "en": "Match (Rise or fall in carotid sinus pressure): Decreased cardiac output",
+    "en": "Which of the following correctly describes decreased cardiac output (Rise or fall in carotid sinus pressure)?",
     "ar": "طابق (Rise or fall in carotid sinus pressure): نقص النتاج القلبي"
    },
    "opts": {
@@ -1933,13 +1933,13 @@ allLectures.push({
    },
    "correct": 0,
    "hint": {
-    "en": "*Why:* her own matching key for this group gives A for this item. <br><b>Her key</b> · matching part of the sheet.",
+    "en": "*Why:* her own key for this group gives A for this item. <br><b>Her key</b> · from her answer key.",
     "ar": "*السبب:* مفتاح التطابق الخاص بالدكتورة لهذه المجموعة يعطي A لهذا البند. <br><b>مفتاح الدكتورة</b> · جزء التطابق من الشيت."
    }
   },
   {
    "q": {
-    "en": "Match (Definitions): Stroke volume",
+    "en": "Which of the following correctly describes stroke volume (Definitions)?",
     "ar": "طابق (Definitions): حجم الضربة"
    },
    "opts": {
@@ -1960,13 +1960,13 @@ allLectures.push({
    },
    "correct": 3,
    "hint": {
-    "en": "*Why:* her own matching key for this group gives D for this item. <br><b>Her key</b> · matching part of the sheet.",
+    "en": "*Why:* her own key for this group gives D for this item. <br><b>Her key</b> · from her answer key.",
     "ar": "*السبب:* مفتاح التطابق الخاص بالدكتورة لهذه المجموعة يعطي D لهذا البند. <br><b>مفتاح الدكتورة</b> · جزء التطابق من الشيت."
    }
   },
   {
    "q": {
-    "en": "Match (Definitions): Cardiac output",
+    "en": "Which of the following correctly describes cardiac output (Definitions)?",
     "ar": "طابق (Definitions): النتاج القلبي"
    },
    "opts": {
@@ -1987,13 +1987,13 @@ allLectures.push({
    },
    "correct": 1,
    "hint": {
-    "en": "*Why:* her own matching key for this group gives B for this item. <br><b>Her key</b> · matching part of the sheet.",
+    "en": "*Why:* her own key for this group gives B for this item. <br><b>Her key</b> · from her answer key.",
     "ar": "*السبب:* مفتاح التطابق الخاص بالدكتورة لهذه المجموعة يعطي B لهذا البند. <br><b>مفتاح الدكتورة</b> · جزء التطابق من الشيت."
    }
   },
   {
    "q": {
-    "en": "Match (Definitions): Absolute refractory period",
+    "en": "Which of the following correctly describes absolute refractory period (Definitions)?",
     "ar": "طابق (Definitions): الفترة الحرارية المطلقة"
    },
    "opts": {
@@ -2014,13 +2014,13 @@ allLectures.push({
    },
    "correct": 4,
    "hint": {
-    "en": "*Why:* her own matching key for this group gives E for this item. <br><b>Her key</b> · matching part of the sheet.",
+    "en": "*Why:* her own key for this group gives E for this item. <br><b>Her key</b> · from her answer key.",
     "ar": "*السبب:* مفتاح التطابق الخاص بالدكتورة لهذه المجموعة يعطي E لهذا البند. <br><b>مفتاح الدكتورة</b> · جزء التطابق من الشيت."
    }
   },
   {
    "q": {
-    "en": "Match (Definitions): Relative refractory period",
+    "en": "Which of the following correctly describes relative refractory period (Definitions)?",
     "ar": "طابق (Definitions): الفترة الحرارية النسبية"
    },
    "opts": {
@@ -2041,13 +2041,13 @@ allLectures.push({
    },
    "correct": 0,
    "hint": {
-    "en": "*Why:* her own matching key for this group gives A for this item. <br><b>Her key</b> · matching part of the sheet.",
+    "en": "*Why:* her own key for this group gives A for this item. <br><b>Her key</b> · from her answer key.",
     "ar": "*السبب:* مفتاح التطابق الخاص بالدكتورة لهذه المجموعة يعطي A لهذا البند. <br><b>مفتاح الدكتورة</b> · جزء التطابق من الشيت."
    }
   },
   {
    "q": {
-    "en": "Match (Definitions): Peripheral resistance",
+    "en": "Which of the following correctly describes peripheral resistance (Definitions)?",
     "ar": "طابق (Definitions): المقاومة الطرفية"
    },
    "opts": {
@@ -2068,13 +2068,13 @@ allLectures.push({
    },
    "correct": 2,
    "hint": {
-    "en": "*Why:* her own matching key for this group gives C for this item. <br><b>Her key</b> · matching part of the sheet.",
+    "en": "*Why:* her own key for this group gives C for this item. <br><b>Her key</b> · from her answer key.",
     "ar": "*السبب:* مفتاح التطابق الخاص بالدكتورة لهذه المجموعة يعطي C لهذا البند. <br><b>مفتاح الدكتورة</b> · جزء التطابق من الشيت."
    }
   },
   {
    "q": {
-    "en": "Match (Nerve supply of the heart): Right vagus",
+    "en": "Which of the following correctly describes right vagus (Nerve supply of the heart)?",
     "ar": "طابق (Nerve supply of the heart): المبهم الأيمن"
    },
    "opts": {
@@ -2093,13 +2093,13 @@ allLectures.push({
    },
    "correct": 2,
    "hint": {
-    "en": "*Why:* her own matching key for this group gives C for this item. <br><b>Her key</b> · matching part of the sheet.",
+    "en": "*Why:* her own key for this group gives C for this item. <br><b>Her key</b> · from her answer key.",
     "ar": "*السبب:* مفتاح التطابق الخاص بالدكتورة لهذه المجموعة يعطي C لهذا البند. <br><b>مفتاح الدكتورة</b> · جزء التطابق من الشيت."
    }
   },
   {
    "q": {
-    "en": "Match (Nerve supply of the heart): Left vagus",
+    "en": "Which of the following correctly describes left vagus (Nerve supply of the heart)?",
     "ar": "طابق (Nerve supply of the heart): المبهم الأيسر"
    },
    "opts": {
@@ -2118,13 +2118,13 @@ allLectures.push({
    },
    "correct": 0,
    "hint": {
-    "en": "*Why:* her own matching key for this group gives A for this item. <br><b>Her key</b> · matching part of the sheet.",
+    "en": "*Why:* her own key for this group gives A for this item. <br><b>Her key</b> · from her answer key.",
     "ar": "*السبب:* مفتاح التطابق الخاص بالدكتورة لهذه المجموعة يعطي A لهذا البند. <br><b>مفتاح الدكتورة</b> · جزء التطابق من الشيت."
    }
   },
   {
    "q": {
-    "en": "Match (Nerve supply of the heart): Sympathetic nerves",
+    "en": "Which of the following correctly describes sympathetic nerves (Nerve supply of the heart)?",
     "ar": "طابق (Nerve supply of the heart): الأعصاب السمبثاوية"
    },
    "opts": {
@@ -2143,13 +2143,13 @@ allLectures.push({
    },
    "correct": 1,
    "hint": {
-    "en": "*Why:* her own matching key for this group gives B for this item. <br><b>Her key</b> · matching part of the sheet.",
+    "en": "*Why:* her own key for this group gives B for this item. <br><b>Her key</b> · from her answer key.",
     "ar": "*السبب:* مفتاح التطابق الخاص بالدكتورة لهذه المجموعة يعطي B لهذا البند. <br><b>مفتاح الدكتورة</b> · جزء التطابق من الشيت."
    }
   },
   {
    "q": {
-    "en": "Match (Nerve supply of the heart): Parasympathetic (vagus) nerves",
+    "en": "Which of the following correctly describes parasympathetic (vagus) nerves (Nerve supply of the heart)?",
     "ar": "طابق (Nerve supply of the heart): الأعصاب الباراسمبثاوية"
    },
    "opts": {
@@ -2168,13 +2168,13 @@ allLectures.push({
    },
    "correct": 3,
    "hint": {
-    "en": "*Why:* her own matching key for this group gives D for this item. <br><b>Her key</b> · matching part of the sheet.",
+    "en": "*Why:* her own key for this group gives D for this item. <br><b>Her key</b> · from her answer key.",
     "ar": "*السبب:* مفتاح التطابق الخاص بالدكتورة لهذه المجموعة يعطي D لهذا البند. <br><b>مفتاح الدكتورة</b> · جزء التطابق من الشيت."
    }
   },
   {
    "q": {
-    "en": "Match (Blood vessels): Aorta and large arteries",
+    "en": "Which of the following correctly describes aorta and large arteries (Blood vessels)?",
     "ar": "طابق (Blood vessels): الأبهر والشرايين الكبيرة"
    },
    "opts": {
@@ -2193,13 +2193,13 @@ allLectures.push({
    },
    "correct": 3,
    "hint": {
-    "en": "*Why:* her own matching key for this group gives D for this item. <br><b>Her key</b> · matching part of the sheet.",
+    "en": "*Why:* her own key for this group gives D for this item. <br><b>Her key</b> · from her answer key.",
     "ar": "*السبب:* مفتاح التطابق الخاص بالدكتورة لهذه المجموعة يعطي D لهذا البند. <br><b>مفتاح الدكتورة</b> · جزء التطابق من الشيت."
    }
   },
   {
    "q": {
-    "en": "Match (Blood vessels): Arterioles",
+    "en": "Which of the following correctly describes arterioles (Blood vessels)?",
     "ar": "طابق (Blood vessels): الشريينات"
    },
    "opts": {
@@ -2218,13 +2218,13 @@ allLectures.push({
    },
    "correct": 1,
    "hint": {
-    "en": "*Why:* her own matching key for this group gives B for this item. <br><b>Her key</b> · matching part of the sheet.",
+    "en": "*Why:* her own key for this group gives B for this item. <br><b>Her key</b> · from her answer key.",
     "ar": "*السبب:* مفتاح التطابق الخاص بالدكتورة لهذه المجموعة يعطي B لهذا البند. <br><b>مفتاح الدكتورة</b> · جزء التطابق من الشيت."
    }
   },
   {
    "q": {
-    "en": "Match (Blood vessels): Capillaries",
+    "en": "Which of the following correctly describes capillaries (Blood vessels)?",
     "ar": "طابق (Blood vessels): الشعيرات"
    },
    "opts": {
@@ -2243,13 +2243,13 @@ allLectures.push({
    },
    "correct": 0,
    "hint": {
-    "en": "*Why:* her own matching key for this group gives A for this item. <br><b>Her key</b> · matching part of the sheet.",
+    "en": "*Why:* her own key for this group gives A for this item. <br><b>Her key</b> · from her answer key.",
     "ar": "*السبب:* مفتاح التطابق الخاص بالدكتورة لهذه المجموعة يعطي A لهذا البند. <br><b>مفتاح الدكتورة</b> · جزء التطابق من الشيت."
    }
   },
   {
    "q": {
-    "en": "Match (Blood vessels): Veins",
+    "en": "Which of the following correctly describes veins (Blood vessels)?",
     "ar": "طابق (Blood vessels): الأوردة"
    },
    "opts": {
@@ -2268,13 +2268,13 @@ allLectures.push({
    },
    "correct": 2,
    "hint": {
-    "en": "*Why:* her own matching key for this group gives C for this item. <br><b>Her key</b> · matching part of the sheet.",
+    "en": "*Why:* her own key for this group gives C for this item. <br><b>Her key</b> · from her answer key.",
     "ar": "*السبب:* مفتاح التطابق الخاص بالدكتورة لهذه المجموعة يعطي C لهذا البند. <br><b>مفتاح الدكتورة</b> · جزء التطابق من الشيت."
    }
   },
   {
    "q": {
-    "en": "Match (Effect on heart rate): Fever",
+    "en": "Which of the following correctly describes fever (Effect on heart rate)?",
     "ar": "طابق (Effect on heart rate): الحمى"
    },
    "opts": {
@@ -2289,13 +2289,13 @@ allLectures.push({
    },
    "correct": 0,
    "hint": {
-    "en": "*Why:* her own matching key for this group gives A for this item. <br><b>Her key</b> · matching part of the sheet.",
+    "en": "*Why:* her own key for this group gives A for this item. <br><b>Her key</b> · from her answer key.",
     "ar": "*السبب:* مفتاح التطابق الخاص بالدكتورة لهذه المجموعة يعطي A لهذا البند. <br><b>مفتاح الدكتورة</b> · جزء التطابق من الشيت."
    }
   },
   {
    "q": {
-    "en": "Match (Effect on heart rate): Vagal stimulation",
+    "en": "Which of the following correctly describes vagal stimulation (Effect on heart rate)?",
     "ar": "طابق (Effect on heart rate): تنبيه المبهم"
    },
    "opts": {
@@ -2310,13 +2310,13 @@ allLectures.push({
    },
    "correct": 1,
    "hint": {
-    "en": "*Why:* her own matching key for this group gives B for this item. <br><b>Her key</b> · matching part of the sheet.",
+    "en": "*Why:* her own key for this group gives B for this item. <br><b>Her key</b> · from her answer key.",
     "ar": "*السبب:* مفتاح التطابق الخاص بالدكتورة لهذه المجموعة يعطي B لهذا البند. <br><b>مفتاح الدكتورة</b> · جزء التطابق من الشيت."
    }
   },
   {
    "q": {
-    "en": "Match (Effect on heart rate): Hypothyroidism",
+    "en": "Which of the following correctly describes hypothyroidism (Effect on heart rate)?",
     "ar": "طابق (Effect on heart rate): قصور الغدة الدرقية"
    },
    "opts": {
@@ -2331,13 +2331,13 @@ allLectures.push({
    },
    "correct": 1,
    "hint": {
-    "en": "*Why:* her own matching key for this group gives B for this item. <br><b>Her key</b> · matching part of the sheet.",
+    "en": "*Why:* her own key for this group gives B for this item. <br><b>Her key</b> · from her answer key.",
     "ar": "*السبب:* مفتاح التطابق الخاص بالدكتورة لهذه المجموعة يعطي B لهذا البند. <br><b>مفتاح الدكتورة</b> · جزء التطابق من الشيت."
    }
   },
   {
    "q": {
-    "en": "Match (Effect on heart rate): Adrenaline",
+    "en": "Which of the following correctly describes adrenaline (Effect on heart rate)?",
     "ar": "طابق (Effect on heart rate): الأدرينالين"
    },
    "opts": {
@@ -2352,13 +2352,13 @@ allLectures.push({
    },
    "correct": 0,
    "hint": {
-    "en": "*Why:* her own matching key for this group gives A for this item. <br><b>Her key</b> · matching part of the sheet.",
+    "en": "*Why:* her own key for this group gives A for this item. <br><b>Her key</b> · from her answer key.",
     "ar": "*السبب:* مفتاح التطابق الخاص بالدكتورة لهذه المجموعة يعطي A لهذا البند. <br><b>مفتاح الدكتورة</b> · جزء التطابق من الشيت."
    }
   },
   {
    "q": {
-    "en": "Match (Effect on heart rate): Rise in carotid sinus pressure",
+    "en": "Which of the following correctly describes rise in carotid sinus pressure (Effect on heart rate)?",
     "ar": "طابق (Effect on heart rate): ارتفاع ضغط الجيب السباتي"
    },
    "opts": {
@@ -2373,13 +2373,13 @@ allLectures.push({
    },
    "correct": 1,
    "hint": {
-    "en": "*Why:* her own matching key for this group gives B for this item. <br><b>Her key</b> · matching part of the sheet.",
+    "en": "*Why:* her own key for this group gives B for this item. <br><b>Her key</b> · from her answer key.",
     "ar": "*السبب:* مفتاح التطابق الخاص بالدكتورة لهذه المجموعة يعطي B لهذا البند. <br><b>مفتاح الدكتورة</b> · جزء التطابق من الشيت."
    }
   },
   {
    "q": {
-    "en": "Match (Effect on heart rate): Increased venous return",
+    "en": "Which of the following correctly describes increased venous return (Effect on heart rate)?",
     "ar": "طابق (Effect on heart rate): زيادة العائد الوريدي"
    },
    "opts": {
@@ -2394,13 +2394,13 @@ allLectures.push({
    },
    "correct": 0,
    "hint": {
-    "en": "*Why:* her own matching key for this group gives A for this item. <br><b>Her key</b> · matching part of the sheet.",
+    "en": "*Why:* her own key for this group gives A for this item. <br><b>Her key</b> · from her answer key.",
     "ar": "*السبب:* مفتاح التطابق الخاص بالدكتورة لهذه المجموعة يعطي A لهذا البند. <br><b>مفتاح الدكتورة</b> · جزء التطابق من الشيت."
    }
   },
   {
    "q": {
-    "en": "Match (Effect on heart rate): Hyperthyroidism",
+    "en": "Which of the following correctly describes hyperthyroidism (Effect on heart rate)?",
     "ar": "طابق (Effect on heart rate): فرط الغدة الدرقية"
    },
    "opts": {
@@ -2415,13 +2415,13 @@ allLectures.push({
    },
    "correct": 0,
    "hint": {
-    "en": "*Why:* her own matching key for this group gives A for this item. <br><b>Her key</b> · matching part of the sheet.",
+    "en": "*Why:* her own key for this group gives A for this item. <br><b>Her key</b> · from her answer key.",
     "ar": "*السبب:* مفتاح التطابق الخاص بالدكتورة لهذه المجموعة يعطي A لهذا البند. <br><b>مفتاح الدكتورة</b> · جزء التطابق من الشيت."
    }
   },
   {
    "q": {
-    "en": "Match (Effect on heart rate): Acetylcholine",
+    "en": "Which of the following correctly describes acetylcholine (Effect on heart rate)?",
     "ar": "طابق (Effect on heart rate): الأستيل كولين"
    },
    "opts": {
@@ -2436,7 +2436,7 @@ allLectures.push({
    },
    "correct": 1,
    "hint": {
-    "en": "*Why:* her own matching key for this group gives B for this item. <br><b>Her key</b> · matching part of the sheet.",
+    "en": "*Why:* her own key for this group gives B for this item. <br><b>Her key</b> · from her answer key.",
     "ar": "*السبب:* مفتاح التطابق الخاص بالدكتورة لهذه المجموعة يعطي B لهذا البند. <br><b>مفتاح الدكتورة</b> · جزء التطابق من الشيت."
    }
   }

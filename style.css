@@ -1507,3 +1507,30 @@ html[dir="rtl"] .match-list li {
 .ans-table th { font-weight: 800; background: #F7F7F7; }
 .rev-flip-body ol, .rev-flip-body ul { margin: 4px 0; padding-inline-start: 22px; }
 .rev-flip-body li { margin: 3px 0; }
+
+/* ---- Readability fix: review text wraps instead of scrolling sideways ----
+   The earlier "no wrapping + horizontal scroll" rules cut every explanation
+   line off at the right edge on both desktop and phone. Text now wraps; only
+   the comparison columns keep a horizontal layout, and they shrink to fit. */
+.rev-section-title,
+.rev-node-title,
+.rev-node-content,
+.rev-flip-body,
+.rev-compare-head,
+.rev-compare-body,
+.rev-step-text,
+.rev-chip,
+.rev-flip-header > span:first-child {
+    white-space: normal;
+    overflow-wrap: anywhere;
+    word-break: break-word;
+    overflow-x: visible;
+}
+.rev-chips { display: flex; flex-wrap: wrap; overflow-x: visible; }
+.rev-steps { overflow-x: visible; }
+.rev-compare { flex-wrap: nowrap; overflow-x: visible; }
+.rev-compare-col { flex: 1 1 0; min-width: 0; }
+@media (max-width: 560px) {
+    .rev-compare { flex-wrap: wrap; }
+    .rev-compare-col { flex: 1 1 100%; min-width: 100%; }
+}

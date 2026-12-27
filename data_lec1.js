@@ -609,8 +609,8 @@ allLectures.push({
       "ar": "قارن بين السائل داخل الخلايا والسائل خارج الخلايا في جدول."
      },
      "content": {
-      "en": "ICF: inside the cell; 2/3 of body fluid (28 L); more protein; K⁺ 145 mmol/L; Na⁺ 10 mmol/L; more phosphate. <br>ECF: outside the cell; 1/3 of body fluid (14 L); interstitial fluid has no protein while plasma has protein; K⁺ 4 mmol/L; Na⁺ 145 mmol/L; more chloride. <br>Ionic composition is very different, but total ionic concentration and total osmotic concentration are identical (p.14, p.16).",
-      "ar": "الداخلي: داخل الخلية؛ ثلثا السوائل (28 لتر)؛ بروتين أكثر؛ بوتاسيوم 145؛ صوديوم 10؛ فوسفات أكثر. <br>الخارجي: خارج الخلية؛ ثلث السوائل (14 لتر)؛ البيني بلا بروتين والبلازما بها بروتين؛ بوتاسيوم 4؛ صوديوم 145؛ كلوريد أكثر. <br>التركيب الأيوني مختلف جداً لكن التركيز الأيوني الكلي والأسموزي الكلي متطابقان (ص.14، ص.16)."
+      "en": "<table class=\"terms-table ans-table\"><thead><tr><th></th><th>Intracellular fluid (ICF)</th><th>Extracellular fluid (ECF)</th></tr></thead><tbody><tr><td class=\"term-en\">Volume</td><td>2/3 of body fluid, 28 L</td><td>1/3 of body fluid, 14 L</td></tr><tr><td class=\"term-en\">Protein</td><td>More protein</td><td>Interstitial fluid has no protein; plasma has protein</td></tr><tr><td class=\"term-en\">Potassium</td><td>145 mmol/L</td><td>4 mmol/L</td></tr><tr><td class=\"term-en\">Sodium</td><td>10 mmol/L</td><td>145 mmol/L</td></tr><tr><td class=\"term-en\">Other ions</td><td>More phosphate</td><td>More chloride</td></tr></tbody></table>",
+      "ar": "<table class=\"terms-table ans-table\"><thead><tr><th></th><th>السائل داخل الخلايا</th><th>السائل خارج الخلايا</th></tr></thead><tbody><tr><td class=\"term-en\">الحجم</td><td>ثلثا السوائل، 28 لتر</td><td>الثلث، 14 لتر</td></tr><tr><td class=\"term-en\">البروتين</td><td>بروتين أكثر</td><td>السائل البيني بلا بروتين والبلازما بها بروتين</td></tr><tr><td class=\"term-en\">البوتاسيوم</td><td>145</td><td>4</td></tr><tr><td class=\"term-en\">الصوديوم</td><td>10</td><td>145</td></tr><tr><td class=\"term-en\">أيونات أخرى</td><td>فوسفات أكثر</td><td>كلوريد أكثر</td></tr></tbody></table>"
      }
     },
     {
@@ -620,8 +620,8 @@ allLectures.push({
       "ar": "اذكر العوامل التي تؤثر على محتوى ماء الجسم."
      },
      "content": {
-      "en": "1) Body fat: thin people have more fluid than obese people, because lean tissue holds more water than fat. <br>2) Gender: males 60%, females 40-50% (males have more lean tissue). <br>3) Age: body fluids decrease with aging because lean tissue decreases and fat increases (p.18).",
-      "ar": "1) دهون الجسم: النحيف سوائله أكثر لأن الأنسجة العضلية تحتوي ماء أكثر من الدهن. <br>2) النوع: ذكور 60% وإناث 40-50%. <br>3) العمر: تقل السوائل مع التقدم لأن العضلات تقل والدهون تزيد (ص.18)."
+      "en": "<ol><li>Body fat: thin people have more fluid than obese people, because lean tissue holds more water than fat. </li><li>Gender: males 60%, females 40-50% (males have more lean tissue). </li><li>Age: body fluids decrease with aging because lean tissue decreases and fat increases (p.18).</li></ol>",
+      "ar": "<ol><li>دهون الجسم: النحيف سوائله أكثر لأن الأنسجة العضلية تحتوي ماء أكثر من الدهن. </li><li>النوع: ذكور 60% وإناث 40-50%. </li><li>العمر: تقل السوائل مع التقدم لأن العضلات تقل والدهون تزيد (ص.18).</li></ol>"
      }
     },
     {
@@ -631,8 +631,8 @@ allLectures.push({
       "ar": "اذكر كيف يحافظ الجسم على توازن الماء."
      },
      "content": {
-      "en": "By keeping water input equal to water output (p.19). <br>1) <b>Hypothalamus:</b> water loss raises ECF osmolarity → osmoreceptors stimulated → thirst and water intake increase, and ADH secretion increases → more water reabsorption in the kidney (p.20). <br>2) <b>Kidney:</b> the master regulator; the glomeruli filter about 180 L/day but only 1.5 L becomes urine, and the fine adjustment is done in the distal tubule and collecting duct under ADH and aldosterone (p.21).",
-      "ar": "بجعل الماء الداخل مساوياً للماء الخارج (ص.19). <br>1) <b>الهيبوثالامس:</b> نقص الماء يرفع أسموزية السائل الخارجي ← تنبيه مستقبلات الأسموزية ← عطش وزيادة الشرب وزيادة ADH ← زيادة إعادة امتصاص الماء في الكلية (ص.20). <br>2) <b>الكلية:</b> المنظم الرئيسي؛ ترشح 180 لتر يومياً ولا يخرج بول إلا 1.5 لتر، والتعديل الدقيق في الأنبوب البعيد والقناة الجامعة تحت ADH والألدوستيرون (ص.21)."
+      "en": "By keeping water input equal to water output (p.19). <br><ol><li><b>Hypothalamus:</b> water loss raises ECF osmolarity → osmoreceptors stimulated → thirst and water intake increase, and ADH secretion increases → more water reabsorption in the kidney (p.20). </li><li><b>Kidney:</b> the master regulator; the glomeruli filter about 180 L/day but only 1.5 L becomes urine, and the fine adjustment is done in the distal tubule and collecting duct under ADH and aldosterone (p.21).</li></ol>",
+      "ar": "بجعل الماء الداخل مساوياً للماء الخارج (ص.19). <br><ol><li><b>الهيبوثالامس:</b> نقص الماء يرفع أسموزية السائل الخارجي ← تنبيه مستقبلات الأسموزية ← عطش وزيادة الشرب وزيادة ADH ← زيادة إعادة امتصاص الماء في الكلية (ص.20). </li><li><b>الكلية:</b> المنظم الرئيسي؛ ترشح 180 لتر يومياً ولا يخرج بول إلا 1.5 لتر، والتعديل الدقيق في الأنبوب البعيد والقناة الجامعة تحت ADH والألدوستيرون (ص.21).</li></ol>"
      }
     },
     {

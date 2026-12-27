@@ -1500,3 +1500,10 @@ html[dir="rtl"] .match-list li {
         grid-template-columns: 1fr;
     }
 }
+
+/* answer tables inside essay reveals */
+.ans-table { width: 100%; display: block; overflow-x: auto; border-collapse: collapse; font-size: 14px; margin: 4px 0; }
+.ans-table th, .ans-table td { padding: 7px 9px; border-bottom: 1px solid #E5E5E5; text-align: start; vertical-align: top; }
+.ans-table th { font-weight: 800; background: #F7F7F7; }
+.rev-flip-body ol, .rev-flip-body ul { margin: 4px 0; padding-inline-start: 22px; }
+.rev-flip-body li { margin: 3px 0; }

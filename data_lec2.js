@@ -536,8 +536,8 @@ allLectures.push({
       "ar": "اذكر وظائف بروتينات غشاء الخلية."
      },
      "content": {
-      "en": "1) Channel: allows ions to flow in and out. 2) Carrier: transports water-soluble substances across. 3) Receptor: binds hormones and drugs, on the outer surface. 4) Enzyme: controls chemical reactions, on the inner surface. 5) Linker: connects cells together (p.5).",
-      "ar": "1) قناة: تسمح للأيونات بالمرور. 2) حامل: ينقل المواد الذائبة في الماء. 3) مستقبل: يرتبط بالهرمونات والأدوية على السطح الخارجي. 4) إنزيم: يتحكم في التفاعلات على السطح الداخلي. 5) رابط: يربط الخلايا (ص.5)."
+      "en": "<ol><li>Channel: allows ions to flow in and out. 2) Carrier: transports water-soluble substances across. 3) Receptor: binds hormones and drugs, on the outer surface. 4) Enzyme: controls chemical reactions, on the inner surface. 5) Linker: connects cells together (p.5).</li></ol>",
+      "ar": "<ol><li>قناة: تسمح للأيونات بالمرور. 2) حامل: ينقل المواد الذائبة في الماء. 3) مستقبل: يرتبط بالهرمونات والأدوية على السطح الخارجي. 4) إنزيم: يتحكم في التفاعلات على السطح الداخلي. 5) رابط: يربط الخلايا (ص.5).</li></ol>"
      }
     },
     {
@@ -569,8 +569,8 @@ allLectures.push({
       "ar": "قارن بين النقل السلبي والنشط في جدول (استخدام الطاقة، تدرج التركيز، بروتين النقل)."
      },
      "content": {
-      "en": "<b>Energy use:</b> passive does not require ATP; active requires ATP (p.20). <br><b>Concentration gradient:</b> passive moves along (down) the gradient; active moves against the gradient (p.8, p.12, p.20). <br><b>Transport protein:</b> passive - optional (channel or carrier) or none; active - necessary (pumps or carrier), or none for vesicular (p.20).",
-      "ar": "<b>الطاقة:</b> السلبي لا يحتاج ATP والنشط يحتاج (ص.20). <br><b>تدرج التركيز:</b> السلبي مع التدرج والنشط عكسه (ص.8، ص.12، ص.20). <br><b>بروتين النقل:</b> السلبي اختياري (قناة أو حامل) أو بدون، والنشط ضروري (مضخات أو حامل) أو بدون في الحويصلات (ص.20)."
+      "en": "<table class=\"terms-table ans-table\"><thead><tr><th></th><th>Passive transport</th><th>Active transport</th></tr></thead><tbody><tr><td class=\"term-en\">Energy</td><td>No ATP</td><td>Requires ATP</td></tr><tr><td class=\"term-en\">Gradient</td><td>Along (down) the gradient</td><td>Against the gradient</td></tr><tr><td class=\"term-en\">Protein</td><td>Optional (channel or carrier) or none</td><td>Necessary (pumps or carrier)</td></tr><tr><td class=\"term-en\">Types</td><td>Simple diffusion, facilitated diffusion, osmosis</td><td>Primary and secondary (co-transport, counter-transport)</td></tr><tr><td class=\"term-en\">Example</td><td>O2/CO2 by simple diffusion; water through aquaporins</td><td>Na-K pump; sodium-glucose co-transport</td></tr></tbody></table><br><i>Derived from the lecture, p.20.</i>",
+      "ar": "<table class=\"terms-table ans-table\"><thead><tr><th></th><th>النقل السلبي</th><th>النقل النشط</th></tr></thead><tbody><tr><td class=\"term-en\">الطاقة</td><td>بدون ATP</td><td>يحتاج ATP</td></tr><tr><td class=\"term-en\">التدرج</td><td>مع التدرج</td><td>عكس التدرج</td></tr><tr><td class=\"term-en\">البروتين</td><td>اختياري (قناة أو حامل) أو بدون</td><td>ضروري (مضخة أو حامل)</td></tr><tr><td class=\"term-en\">الأنواع</td><td>انتشار بسيط وميسر وأسموزية</td><td>أولي وثانوي (مشترك وتبادلي)</td></tr><tr><td class=\"term-en\">مثال</td><td>الأكسجين وثاني أكسيد الكربون، والماء بالأكوابورينات</td><td>مضخة الصوديوم-بوتاسيوم، والنقل المشترك للجلوكوز</td></tr></tbody></table><br><i>مستنتجة من المحاضرة، ص.20.</i>"
      }
     },
     {
@@ -580,8 +580,8 @@ allLectures.push({
       "ar": "قارن بين البلعمة والشرب الخلوي (التعريف، المواد الداخلة، الاسم الآخر، الخلايا التي تستخدمه)."
      },
      "content": {
-      "en": "<b>Definition:</b> phagocytosis engulfs large solid material in a vesicle (phagosome); pinocytosis ingests a small amount of extracellular fluid in vesicles (p.18, p.21). <br><b>Materials:</b> phagocytosis - solid material such as bacteria and dead cells; pinocytosis - fluid with solutes and small molecules. <br><b>Other name:</b> phagocytosis = cell eating; pinocytosis = cell drinking. <br><b>Cells:</b> phagocytosis - phagocytes (neutrophil, macrophage, dendritic cell); pinocytosis - all cell types.",
-      "ar": "<b>التعريف:</b> البلعمة تلتقم مواد صلبة كبيرة في جسم بلعمي، والشرب يلتقم كمية صغيرة من السائل خارج الخلايا في حويصلات (ص.18، ص.21). <br><b>المواد:</b> البلعمة مواد صلبة كالبكتيريا والخلايا الميتة، والشرب سائل بمواد مذابة وجزيئات صغيرة. <br><b>الاسم الآخر:</b> البلعمة = الأكل الخلوي، والشرب = الشرب الخلوي. <br><b>الخلايا:</b> البلعمة في البلاعم (عدلات، ماكروفاج، شجيرية)، والشرب في كل الخلايا."
+      "en": "<table class=\"terms-table ans-table\"><thead><tr><th></th><th>Phagocytosis</th><th>Pinocytosis</th></tr></thead><tbody><tr><td class=\"term-en\">Definition</td><td>Engulfing large solid material in a phagosome</td><td>Ingesting a small amount of extracellular fluid in vesicles</td></tr><tr><td class=\"term-en\">Material</td><td>Solids such as bacteria and dead cells</td><td>Fluid with solutes and small molecules</td></tr><tr><td class=\"term-en\">Other name</td><td>Cell eating</td><td>Cell drinking</td></tr><tr><td class=\"term-en\">Cells</td><td>Phagocytes: neutrophil, macrophage, dendritic cell</td><td>All cell types</td></tr></tbody></table>",
+      "ar": "<table class=\"terms-table ans-table\"><thead><tr><th></th><th>البلعمة</th><th>الشرب الخلوي</th></tr></thead><tbody><tr><td class=\"term-en\">التعريف</td><td>التقام مواد صلبة كبيرة في جسم بلعمي</td><td>إدخال كمية صغيرة من السائل خارج الخلايا في حويصلات</td></tr><tr><td class=\"term-en\">المواد</td><td>مواد صلبة كالبكتيريا والخلايا الميتة</td><td>سائل بمواد مذابة وجزيئات صغيرة</td></tr><tr><td class=\"term-en\">الاسم الآخر</td><td>الأكل الخلوي</td><td>الشرب الخلوي</td></tr><tr><td class=\"term-en\">الخلايا</td><td>البلاعم: العدلات والماكروفاج والخلايا الشجيرية</td><td>كل أنواع الخلايا</td></tr></tbody></table>"
      }
     }
    ]
